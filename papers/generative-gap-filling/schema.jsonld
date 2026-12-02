@@ -66,7 +66,7 @@
         }
       ],
       "creativeWorkStatus": "forthcoming",
-      "description": "Tests whether an apparent contractual gap really marks the point where a document has run out of meaning. The study removes negotiated terms from real contracts and asks lay readers, law students, practicing lawyers, and six frontier language models to reconstruct them. Lay readers were correct 55% of the time, lawyers nearly 60%, and the models 88.3%; the models also recovered masked clauses in 87% of 119 additional unseen commercial agreements. The paper argues that hypothetical bargains are often statistically legible, while proposing adversarial safeguards and Choice of Model clauses for legal use.",
+      "description": "If a musician gets hurt and cancels a show, does the booking agent still get paid? We took the sentence that answers that question out of a signed contract and asked readers to work it out from what remained. Across three contracts, practicing lawyers picked the answer the parties had agreed on about six times in ten. Six language models did so nearly nine times in ten.",
       "keywords": [
         "contract law",
         "contract interpretation",

@@ -679,6 +679,14 @@ def _render_paper_page(base_url: str, canonical_base_url: str, paper: PaperInfo)
 </article>
 """
 
+    marker = "<!-- publication-note -->"
+    if paper.summary_md and paper.summary_md.startswith(marker):
+        paragraphs = paper.summary_md.removeprefix(marker).strip().split("\n\n")
+        prose = "".join(f"<p>{html.escape(part)}</p>" for part in paragraphs)
+        manuscript = next((u for u in WORKS[paper.paper_id]["source_urls"] if u.lower().endswith(".pdf")), canonical_urls["raw_pdf"])
+        body = (f"<article><h1>{html.escape(paper.title)}</h1>{prose}"
+                f"<p>{html.escape(bluebook_citation)}</p>"
+                f'<p><a href="{html.escape(manuscript)}">Read the manuscript (PDF)</a></p></article>')
     extra_head = scholarly_json
     title_suffix = "Yonathan Arbel" + (f" ({paper.year})" if paper.year else "")
     return _render_layout(
