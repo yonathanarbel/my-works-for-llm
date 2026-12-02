@@ -1,8 +1,8 @@
 {
-  "title": "ssrn-1641438",
+  "title": "Contract Remedies in Action: Specific Performance",
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -11,5 +11,16 @@
   "year": 2015,
   "repeat_name": true,
   "license_pdf": "https://rightsstatements.org/page/InC/1.0/",
-  "license_pdf_zh": "In Copyright; see source or publisher terms"
+  "license_pdf_zh": "In Copyright; see source or publisher terms",
+  "publication_year": 2015,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "contract-remedies",
+  "citation": "Yonathan A. Arbel, Contract Remedies in Action: Specific Performance, 118 W. Va. L. Rev. 369 (2015).",
+  "ssrn_id": "1641438",
+  "same_as": [
+    "https://researchrepository.wvu.edu/wvlr/vol118/iss1/15/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1641438"
+  ]
 }

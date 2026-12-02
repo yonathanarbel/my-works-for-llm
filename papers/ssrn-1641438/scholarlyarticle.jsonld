@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "CONTRACT REMEDIES IN ACTION: SPECIFIC PERFORMANCE",
+  "name": "Contract Remedies in Action: Specific Performance",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "1641438"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-1641438/",
+  "url": "https://works.battleoftheforms.com/papers/contract-remedies/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,23 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1641438"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1641438",
+    "https://researchrepository.wvu.edu/wvlr/vol118/iss1/15/"
   ],
   "datePublished": "2015",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Contract Remedies in Action: Specific Performance, 118 W. Va. L. Rev. 369 (2015).",
+  "creativeWorkStatus": "published",
   "abstract": "How is a right to specific performance of a contract used by parties? Despite longstanding scholarly interest in the topic, this question has been largely left unexplored. This Article presents a qualitative study of parties and attorneys involved in specific performance litigation. It investigates how parties choose between remedies, whether they negotiate after judgment for specific performance, whether specific performance is implemented, and the difficulties involved in its implementation. The findings reveal important theoretical oversights and challenges to prevailing law. In practice, many plaintiffs opt out of specific performance. This is puzzling as expectation damages are notoriously under compensatory relative to performance. A primary explanation is that it is harder to execute specific relief than a money judgment. Focusing attention on execution provides a valuable lesson: in exactly these circumstances where U.S. law grants specific performance—unique goods—it is least valuable due to a lack of clear standards by which to evaluate performance. Another explanation is lawyer’s bias: attorneys will often advise clients to sue for money damages to ensure easy collection of their own fees.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "encoding": [

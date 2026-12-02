@@ -1,12 +1,16 @@
 {
-  "title": "ssrn-2835482",
+  "title": "Tort Reform through the Backdoor: A Critique of Law and Apologies",
   "slug": "ssrn-2835482",
-  "year": 2016,
+  "year": 2017,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
+    },
+    {
+      "given": "Yotam",
+      "family": "Kaplan"
     }
   ],
   "author_zh": "约纳坦·阿贝尔，美国阿拉巴马大学法学院教授",
@@ -22,5 +26,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2017,
+  "expected_year": null,
+  "preprint_year": 2016,
+  "publication_status": "published",
+  "canonical_slug": "tort-reform-backdoor",
+  "citation": "Yonathan A. Arbel & Yotam Kaplan, Tort Reform Through the Backdoor: A Critique of Law and Apologies, 90 S. Cal. L. Rev. 1199 (2017).",
+  "ssrn_id": "2835482",
+  "same_as": [
+    "https://southerncalifornialawreview.com/wp-content/uploads/2018/01/90_1199.pdf",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2835482"
+  ]
 }

@@ -1,0 +1,1301 @@
+[
+  {
+    "paper_id": "accountable-agents-framework",
+    "slug": "accountable-agents-framework",
+    "title": "The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs",
+    "authors": [
+      "Adam Khoja",
+      "Leo Wu",
+      "Wayne Chang",
+      "Dazza Greenwood",
+      "Sam Boger",
+      "Jakub Kraus",
+      "Anita Srinivasan",
+      "Ian W Eisenberg",
+      "Christian Turner",
+      "Ankit Agarwal",
+      "Yonathan A. Arbel",
+      "Ben Bariach",
+      "Daniel Carpenter",
+      "Stephen Casper",
+      "Inyoung Cheong",
+      "James Fox",
+      "Rokas Gipiškis",
+      "Simon Goldstein",
+      "Thomas Hardjono",
+      "Zoë Hitzig",
+      "Gail Hodges",
+      "Edward Hughes",
+      "Jieun Hwang",
+      "Brian Jabarian",
+      "William Marks",
+      "Soham Mehta",
+      "Niloofar Mireshghallah",
+      "Matthew Mittelsteadt",
+      "Evan Miyazono",
+      "Tim O’Reilly",
+      "Simon Osindero",
+      "Alex Pentland",
+      "Richard Ren",
+      "Anka Reuel",
+      "Noah Ringler",
+      "Peter Salib",
+      "Ido Salomon",
+      "Bruce Schneier",
+      "Christian Schroeder de Witt",
+      "Leon Staufer",
+      "Audrey Tang",
+      "Nenad Tomašev",
+      "Tricia Wang",
+      "Kevin Wei",
+      "Gabriel Weil",
+      "E. Glen Weyl",
+      "Jesse Wright",
+      "Roman Yampolskiy",
+      "Jonathan Zittrain",
+      "Dan Hendrycks",
+      "Gillian K. Hadfield"
+    ],
+    "venue": "Center for AI Safety",
+    "type": "report",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Adam Khoja et al., The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs (Center for AI Safety 2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.accountableagents.ai/",
+      "https://www.accountableagents.ai/paper.pdf"
+    ],
+    "previous_titles": [],
+    "contribution": "Coauthor"
+  },
+  {
+    "paper_id": "a-corps-governing-agentic-economy",
+    "slug": "a-corps-governing-agentic-economy",
+    "title": "A-Corps: Governing the Agentic Economy",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Simon Goldstein",
+      "Peter Salib"
+    ],
+    "venue": "Futurecraft: The Day After AGI (Foundation for American Innovation)",
+    "type": "chapter",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan Arbel, Simon Goldstein & Peter Salib, A-Corps: Governing the Agentic Economy, in Futurecraft: The Day After AGI (Geneva Kirk Drayson ed., Foundation for American Innovation 2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://futurecraft.thefai.org/essays/a-corps-governing-the-agentic-economy/",
+      "https://futurecraft.thefai.org/pdf/essays/a-corps-governing-the-agentic-economy.pdf"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "government-pause-button",
+    "slug": "government-pause-button",
+    "title": "Instead of Nationalizing AI, Give the Government a Pause Button",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Simon Goldstein",
+      "Peter N. Salib"
+    ],
+    "venue": "AI Frontiers",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Simon Goldstein & Peter N. Salib, Instead of Nationalizing AI, Give the Government a Pause Button, AI Frontiers (2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://ai-frontiers.org/articles/instead-of-nationalizing-ai-give-the-government-a-pause-button"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "generative-reasonable-people",
+    "slug": "generative-reasonable-people",
+    "title": "Generative Reasonable People: How AI Saves Institutions",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Wharton Accountable AI Forum",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Generative Reasonable People: How AI Saves Institutions, Wharton Accountable AI Forum (2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.accountableaiforum.com/p/generative-reasonable-people-how"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-7271999",
+    "slug": "ai-nationalization",
+    "title": "AI Nationalization and the Halt Right",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Simon Goldstein",
+      "Peter N. Salib"
+    ],
+    "venue": "SSRN",
+    "type": "working paper",
+    "status": "working paper",
+    "publication_year": null,
+    "expected_year": null,
+    "preprint_year": 2026,
+    "citation": "Yonathan A. Arbel, Simon Goldstein & Peter N. Salib, AI Nationalization and the Halt Right, SSRN (2026).",
+    "ssrn_id": "7271999",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://law-ai.org/ai-nationalization/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7271999"
+    ],
+    "previous_titles": [
+      "AI Nationalization"
+    ]
+  },
+  {
+    "paper_id": "generative-gap-filling",
+    "slug": "generative-gap-filling",
+    "title": "Generative Gap Filling",
+    "authors": [
+      "Yonathan A. Arbel",
+      "David A. Hoffman"
+    ],
+    "venue": "Cornell Law Review",
+    "type": "article",
+    "status": "forthcoming",
+    "publication_year": null,
+    "expected_year": 2027,
+    "preprint_year": 2026,
+    "citation": "Yonathan A. Arbel & David A. Hoffman, Generative Gap Filling, 112 Cornell L. Rev. (forthcoming July 2027).",
+    "ssrn_id": "7153418",
+    "doi": null,
+    "arxiv_id": "2608.21401",
+    "source_urls": [
+      "https://yonathanarbel.com/downloads/Generative-Gap-Filling.pdf",
+      "https://arxiv.org/abs/2608.21401",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7153418"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-6798118",
+    "slug": "ai-revealed-preferences",
+    "title": "AI Revealed Preferences",
+    "authors": [
+      "Sam Wang",
+      "Sofiia Lobanova",
+      "Yonathan Arbel",
+      "Simon Goldstein",
+      "Peter Salib"
+    ],
+    "venue": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society",
+    "type": "conference paper",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": 2026,
+    "citation": "Sam Wang, Sofiia Lobanova, Yonathan Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences, 9 Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society 2688 (2026).",
+    "ssrn_id": "6798118",
+    "doi": "10.1609/aies.v9i4.43341",
+    "arxiv_id": "2608.26178",
+    "source_urls": [
+      "https://doi.org/10.1609/aies.v9i4.43341",
+      "https://arxiv.org/abs/2608.26178",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "new-entity-ai-agents",
+    "slug": "new-entity-ai-agents",
+    "title": "Why Law Needs a New Entity to Govern AI Agents",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Simon Goldstein",
+      "Peter Salib"
+    ],
+    "venue": "CLS Blue Sky Blog",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Simon Goldstein & Peter Salib, Why Law Needs a New Entity to Govern AI Agents, CLS Blue Sky Blog (2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://clsbluesky.law.columbia.edu/2026/06/15/why-law-needs-a-new-entity-to-govern-ai-agents/"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ft-letter-ai-legal-identity",
+    "slug": "ft-letter-ai-legal-identity",
+    "title": "Letter: What Happens Once You Give AI Agents Legal Identity",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Simon Goldstein",
+      "Peter Salib"
+    ],
+    "venue": "Financial Times",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Simon Goldstein & Peter Salib, Letter: What Happens Once You Give AI Agents Legal Identity, Financial Times (2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.ft.com/content/9451b5e9-035e-46e4-bafd-ede04dd13d8b"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "law-following-ai-proceedings",
+    "slug": "law-following-ai-proceedings",
+    "title": "Proceedings of the 2025 Workshop on Law-Following AI",
+    "authors": [
+      "Cullen O'Keefe",
+      "Christoph Winter",
+      "Matthijs M. Maas",
+      "Janna Tay",
+      "Yonathan A. Arbel",
+      "Katie Atkinson",
+      "Sebastian Benthall",
+      "Jack Boeglin",
+      "Claire Boine",
+      "Thomas Burri",
+      "Nicholas Caputo",
+      "Karni Chagal-Feferkorn",
+      "Alan Chan",
+      "Inyoung Cheong",
+      "Mihailis Diamantis",
+      "Talita Dias",
+      "Michael Dorff",
+      "Kevin Frazier",
+      "Neel Guha",
+      "Julius Hattingh",
+      "Maarten Herbosch",
+      "Apostolos Latsonas",
+      "Dan Linna",
+      "Anat Lior",
+      "Jakob Merane",
+      "Sunayana Rane",
+      "Peter N. Salib",
+      "Holli Sargeant",
+      "Daniel Schwarcz",
+      "Niloufer Selvadurai",
+      "Henry A. Thompson",
+      "Paul Weitzel",
+      "Spencer Williams"
+    ],
+    "venue": "Lawfare",
+    "type": "report",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Cullen O'Keefe et al., Proceedings of the 2025 Workshop on Law-Following AI, Lawfare Research Report 26-8 (2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://law-ai.org/proceedings-of-the-2025-workshop-on-law-following-ai/",
+      "https://www.lawfaremedia.org/article/proceedings-of-the-2025-workshop-on-law-following-ai",
+      "https://s3.documentcloud.org/documents/28104532/proceedings-of-the-2025-workshop-on-law-following-ai-1.pdf"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-5181207",
+    "slug": "racing-to-safety",
+    "title": "Racing to Safety: Tax Policy for AI Safety-by-Design",
+    "authors": [
+      "Mirit Eyal-Cohen",
+      "Yonathan Arbel"
+    ],
+    "venue": "SMU Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": 2025,
+    "citation": "Mirit Eyal-Cohen & Yonathan A. Arbel, Racing to Safety: Tax Policy for AI Safety-by-Design, 79 SMU L. Rev. 393 (2026).",
+    "ssrn_id": "5181207",
+    "doi": "10.25172/smulr.79.2.6",
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholar.smu.edu/smulr/vol79/iss2/6/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5181207"
+    ],
+    "previous_titles": [
+      "Tax Levers for a Safer AI Future",
+      "Fiscal Levers for a Safer AI Future: Taxation as a Tool for Ethical Innovation"
+    ]
+  },
+  {
+    "paper_id": "ssrn-6273198",
+    "slug": "how-to-count-ais",
+    "title": "How to Count AIs: Individuation and Liability for AI Agents",
+    "authors": [
+      "Yonathan Arbel",
+      "Simon Goldstein",
+      "Peter N. Salib"
+    ],
+    "venue": "Boston College Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": 2026,
+    "citation": "Yonathan Arbel, Simon Goldstein & Peter N. Salib, How to Count AIs: Individuation and Liability for AI Agents, 67 B.C. L. Rev. 2577 (2026).",
+    "ssrn_id": "6273198",
+    "doi": "10.70167/WAIG1033",
+    "arxiv_id": "2603.10028",
+    "source_urls": [
+      "https://reference-global.com/article/10.70167/WAIG1033",
+      "https://arxiv.org/abs/2603.10028",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6273198"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-5377475",
+    "slug": "generative-reasonable-person",
+    "title": "The Generative Reasonable Person",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "BYU Law Review",
+    "type": "article",
+    "status": "forthcoming",
+    "publication_year": null,
+    "expected_year": 2027,
+    "preprint_year": 2025,
+    "citation": "Yonathan A. Arbel, The Generative Reasonable Person, BYU Law Review (forthcoming 2027).",
+    "ssrn_id": "5377475",
+    "doi": null,
+    "arxiv_id": "2508.02766",
+    "source_urls": [
+      "https://arxiv.org/abs/2508.02766",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377475"
+    ],
+    "previous_titles": [
+      "The Silicon Reasonable Person",
+      "The Silicon Reasonable Person: Can AI Predict How People Judge Reasonableness?"
+    ]
+  },
+  {
+    "paper_id": "ssrn-6288138",
+    "slug": "ai-existential-risk",
+    "title": "Artificial Intelligence and Existential Risk",
+    "authors": [
+      "Matthew Tokson",
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Connecticut Law Review",
+    "type": "article",
+    "status": "forthcoming",
+    "publication_year": null,
+    "expected_year": 2027,
+    "preprint_year": 2026,
+    "citation": "Matthew Tokson & Yonathan A. Arbel, Artificial Intelligence and Existential Risk, 59 Conn. L. Rev. (forthcoming 2027).",
+    "ssrn_id": "6288138",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288138"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ai-race-isnt-real",
+    "slug": "ai-race-isnt-real",
+    "title": "The AI Race Isn’t Real",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Matthew Tokson"
+    ],
+    "venue": "Lawfare",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Matthew Tokson, The AI Race Isn’t Real, Lawfare (2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.lawfaremedia.org/article/the-ai-race-isn-t-real"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "catalytic-regulation",
+    "slug": "catalytic-regulation",
+    "title": "Catalytic Regulation: Incentivizing Safety During a Regulatory Drought",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "AI Frontiers",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2026,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Catalytic Regulation: Incentivizing Safety During a Regulatory Drought, AI Frontiers (2026).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://ai-frontiers.org/articles/catalytic-regulation-incentivizing-safety-during-a-regulatory-drought"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-5380233",
+    "slug": "governing-ai-beyond-grave",
+    "title": "Governing Generative AI Beyond the Grave",
+    "authors": [
+      "Alberto B. Lopez",
+      "Yonathan Arbel"
+    ],
+    "venue": "Florida State University Law Review",
+    "type": "article",
+    "status": "forthcoming",
+    "publication_year": null,
+    "expected_year": 2026,
+    "preprint_year": 2025,
+    "citation": "Alberto B. Lopez & Yonathan Arbel, Governing Generative AI Beyond the Grave, 53 Fla. St. U. L. Rev. (forthcoming 2026).",
+    "ssrn_id": "5380233",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5380233"
+    ],
+    "previous_titles": [
+      "Governing AI Beyond the Grave"
+    ]
+  },
+  {
+    "paper_id": "ssrn-4873649",
+    "slug": "judicial-economy-ai",
+    "title": "Judicial Economy in the Age of AI",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Colorado Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2025,
+    "expected_year": null,
+    "preprint_year": 2024,
+    "citation": "Yonathan A. Arbel, Judicial Economy in the Age of AI, 96 U. Colo. L. Rev. 549 (2025).",
+    "ssrn_id": "4873649",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://lawreview.colorado.edu/print/volume-96/judicial-economy-in-the-age-of-ai-yonathan-a-arbel/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4873649"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-4962098",
+    "slug": "readability-contracts",
+    "title": "The Readability of Contracts: Big Data Analysis",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Journal of Empirical Legal Studies",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": 2024,
+    "citation": "Yonathan A. Arbel, The Readability of Contracts: Big Data Analysis, 21 J. Empirical Legal Stud. 927 (2024).",
+    "ssrn_id": "4962098",
+    "doi": "10.1111/jels.12400",
+    "arxiv_id": null,
+    "source_urls": [
+      "https://doi.org/10.1111/jels.12400",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4962098"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-4526219",
+    "slug": "generative-interpretation",
+    "title": "Generative Interpretation",
+    "authors": [
+      "Yonathan A. Arbel",
+      "David A. Hoffman"
+    ],
+    "venue": "NYU Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": 2023,
+    "citation": "Yonathan A. Arbel & David A. Hoffman, Generative Interpretation, 99 N.Y.U. L. Rev. 451 (2024).",
+    "ssrn_id": "4526219",
+    "doi": null,
+    "arxiv_id": "2308.06907",
+    "source_urls": [
+      "https://nyulawreview.org/issues/volume-99-number-2/generative-interpretation/",
+      "https://arxiv.org/abs/2308.06907",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4526219"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-4666854",
+    "slug": "systemic-regulation-ai",
+    "title": "Systemic Regulation of Artificial Intelligence",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Matthew Tokson",
+      "Albert Lin"
+    ],
+    "venue": "Arizona State Law Journal",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Matthew Tokson & Albert Lin, Systemic Regulation of Artificial Intelligence, 56 Ariz. St. L.J. 545 (2024).",
+    "ssrn_id": "4666854",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://arizonastatelawjournal.org/2024/08/22/systemic-regulation-of-artificial-intelligence/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4666854"
+    ],
+    "previous_titles": [
+      "Systemic Regulation of AI"
+    ]
+  },
+  {
+    "paper_id": "false-choice-ai",
+    "slug": "false-choice-ai",
+    "title": "The False Choice in the Debate Over Artificial Intelligence Regulation",
+    "authors": [
+      "Matthew Tokson",
+      "Yonathan Arbel",
+      "Albert Lin"
+    ],
+    "venue": "Lawfare",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Matthew Tokson, Yonathan Arbel & Albert Lin, The False Choice in the Debate Over Artificial Intelligence Regulation, Lawfare (2024).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.lawfaremedia.org/article/the-false-choice-in-the-debate-over-artificial-intelligence-regulation"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "open-questions-ai-safety",
+    "slug": "open-questions-ai-safety",
+    "title": "Open Questions in Law and AI Safety: An Emerging Research Agenda",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Ryan Copus",
+      "Kevin Frazier",
+      "Noam Kolt",
+      "Alan Z. Rozenshtein",
+      "Peter N. Salib",
+      "Chinmayi Sharma",
+      "Matthew Tokson"
+    ],
+    "venue": "Lawfare",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel et al., Open Questions in Law and AI Safety: An Emerging Research Agenda, Lawfare (2024).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.lawfaremedia.org/article/open-questions-in-law-and-ai-safety-an-emerging-research-agenda"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "thinking-unthinkable-ai-justice",
+    "slug": "thinking-unthinkable-ai-justice",
+    "title": "Thinking the Unthinkable: AI in the Service of Justice",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Capstone Lawyer",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Thinking the Unthinkable: AI in the Service of Justice, Capstone Lawyer (2024).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://stories.ua.edu/thinking-the-unthinkable-ai-in-the-service-of-justice/index.html"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-4021605",
+    "slug": "status-theory-defamation",
+    "title": "A Social Status Theory of Defamation Law",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "UC Irvine Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": 2022,
+    "citation": "Yonathan A. Arbel, A Status Theory of Defamation Law (Alabama Working Paper Series 2022).",
+    "ssrn_id": "4021605",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://escholarship.org/uc/item/31d979db",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4021605"
+    ],
+    "previous_titles": [
+      "A Status Theory of Defamation Law"
+    ]
+  },
+  {
+    "paper_id": "ssrn-4204862",
+    "slug": "truth-bounties",
+    "title": "Truth Bounties: A Market Solution to Fake News",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Michael D. Gilbert"
+    ],
+    "venue": "North Carolina Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2024,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Michael D. Gilbert, Truth Bounties: A Market Solution to Fake News, 102 N.C. L. Rev. 509 (2024).",
+    "ssrn_id": "4204862",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholarship.law.unc.edu/nclr/vol102/iss2/5/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4204862"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-4809006",
+    "slug": "time-contract-interpretation",
+    "title": "Time and Contract Interpretation: Lessons from Machine Learning",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Research Handbook on Law and Time (Edward Elgar)",
+    "type": "chapter",
+    "status": "published",
+    "publication_year": 2025,
+    "expected_year": null,
+    "preprint_year": 2024,
+    "citation": "Yonathan A. Arbel, Time and Contract Interpretation: Lessons from Machine Learning, in Research Handbook on Law and Time 109, 109–130 (Frank Fagan & Saul Levmore eds., 2025).",
+    "ssrn_id": "4809006",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.e-elgar.com/shop/gbp/research-handbook-on-law-and-time-9781035316755.html",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4809006"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-4491043",
+    "slug": "how-smart-readers",
+    "title": "How Smart Are Smart Readers? LLMs and the Future of the No-Reading Problem",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Shmuel (Samuel) I. Becher"
+    ],
+    "venue": "The Cambridge Handbook of Emerging Issues at the Intersection of Commercial Law and Technology",
+    "type": "chapter",
+    "status": "published",
+    "publication_year": 2025,
+    "expected_year": null,
+    "preprint_year": 2023,
+    "citation": "Yonathan A. Arbel & Shmuel (Samuel) I. Becher, How Smart Are Smart Readers? LLMs and the Future of the No-Reading Problem, in The Cambridge Handbook of Emerging Issues at the Intersection of Commercial Law and Technology 336 (Stacy-Ann Elvy & Nancy S. Kim eds., 2025).",
+    "ssrn_id": "4491043",
+    "doi": "10.1017/9781009279079.019",
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.cambridge.org/core/books/cambridge-handbook-of-emerging-issues-at-the-intersection-of-commercial-law-and-technology/how-smart-are-smart-readers-llms-and-the-future-of-the-noreading-problem/BC0FA4007B2FD994C0697060A69648E9",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4491043"
+    ],
+    "previous_titles": [
+      "How Smart are Smart Readers?"
+    ]
+  },
+  {
+    "paper_id": "ssrn-4631897",
+    "slug": "nano-contracts",
+    "title": "On the Scales of Private Law: Nano Contracts",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Harvard Journal of Law & Technology",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2023,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, On the Scales of Private Law: Nano Contracts, 37 Harv. J.L. & Tech. 151 (2023).",
+    "ssrn_id": "4631897",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://jolt.law.harvard.edu/assets/articlePDFs/v37/4-Arbel-On-the-Scales-of-Private-Law.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4631897"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "credibility-effect",
+    "slug": "credibility-effect",
+    "title": "The Credibility Effect: Defamation Law and Audiences",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Journal of Legal Studies",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2023,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, 52 J. Legal Stud. 417 (2023).",
+    "ssrn_id": null,
+    "doi": "10.1086/724220",
+    "arxiv_id": null,
+    "source_urls": [
+      "https://chicagounbound.uchicago.edu/jls/vol52/iss2/5/"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-4181890",
+    "slug": "defamation-bayesian",
+    "title": "Defamation with Bayesian Audiences",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Murat C. Mungan"
+    ],
+    "venue": "Journal of Legal Studies",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2023,
+    "expected_year": null,
+    "preprint_year": 2022,
+    "citation": "Yonathan A. Arbel & Murat C. Mungan, Defamation with Bayesian Audiences, 52 J. Legal Stud. 445 (2023).",
+    "ssrn_id": "4181890",
+    "doi": "10.1086/722803",
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholarship.law.tamu.edu/facscholar/1992/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4181890"
+    ],
+    "previous_titles": [
+      "Defamation Law & Bayesian Audiences",
+      "Regulating Information with Bayesian Audiences"
+    ]
+  },
+  {
+    "paper_id": "smart-readers-regulatory-review",
+    "slug": "smart-readers-regulatory-review",
+    "title": "Contracts and Privacy Policies in the Age of Smart Readers",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Samuel Becher"
+    ],
+    "venue": "The Regulatory Review",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2022,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Samuel Becher, Contracts and Privacy Policies in the Age of Smart Readers, The Regulatory Review (2022).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.theregreview.org/2022/05/09/arbel-becher-contracts-and-privacy-policies-in-the-age-of-smart-readers/"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3740356",
+    "slug": "contracts-smart-readers",
+    "title": "Contracts in the Age of Smart Readers",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Shmuel I. Becher"
+    ],
+    "venue": "George Washington Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2022,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Shmuel I. Becher, Contracts in the Age of Smart Readers, 90 Geo. Wash. L. Rev. 83 (2022).",
+    "ssrn_id": "3740356",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.gwlr.org/contracts-in-the-age-of-smart-readers/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3740356"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3519630",
+    "slug": "all-caps",
+    "title": "ALL-CAPS",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Andrew Toler"
+    ],
+    "venue": "Journal of Empirical Legal Studies",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2020,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Andrew Toler, ALL-CAPS, 17 J. Empirical Legal Stud. 862 (2020).",
+    "ssrn_id": "3519630",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholarship.law.ua.edu/fac_articles/810/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3519630"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3547007",
+    "slug": "payday",
+    "title": "Payday",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Washington University Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2020,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Payday, 98 Wash. U. L. Rev. 1 (2020).",
+    "ssrn_id": "3547007",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://journals.library.wustl.edu/lawreview/article/id/4444/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3547007"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3681083",
+    "slug": "slicing-defamation",
+    "title": "Slicing Defamation by Contract",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Chicago Law Review Online",
+    "type": "essay",
+    "status": "published",
+    "publication_year": 2020,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Slicing Defamation by Contract, U. Chi. L. Rev. Online (Mar. 30, 2020).",
+    "ssrn_id": "3681083",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://lawreview.uchicago.edu/online-archive/slicing-defamation-contract",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3681083"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3501175",
+    "slug": "theory-nudnik",
+    "title": "Theory of the Nudnik: The Future of Consumer Activism and What We Can Do to Stop It",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Roy Shapira"
+    ],
+    "venue": "Vanderbilt Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2020,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Roy Shapira, Theory of the Nudnik: The Future of Consumer Activism and What We Can Do to Stop It, 73 Vand. L. Rev. 929 (2020).",
+    "ssrn_id": "3501175",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholarship.law.vanderbilt.edu/vlr/vol73/iss4/1/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3501175"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3568768",
+    "slug": "consumer-activism",
+    "title": "Consumer Activism: From the Informed Minority to the Crusading Minority",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Roy Shapira"
+    ],
+    "venue": "DePaul Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2020,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Roy Shapira, Consumer Activism: From the Informed Minority to the Crusading Minority, 69 DePaul L. Rev. 233 (2020).",
+    "ssrn_id": "3568768",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://via.library.depaul.edu/law-review/vol69/iss2/3/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3568768"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3311527",
+    "slug": "case-against-defamation",
+    "title": "The Case Against Expanding Defamation Law",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Murat C. Mungan"
+    ],
+    "venue": "Alabama Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2019,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel & Murat Mungan, The Case Against Expanding Defamation Law, 71 Ala. L. Rev. 453 (2019).",
+    "ssrn_id": "3311527",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholarship.law.tamu.edu/facscholar/1852/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3311527"
+    ],
+    "previous_titles": [
+      "The Case Against Expanding Defamation Laws"
+    ]
+  },
+  {
+    "paper_id": "ssrn-3239995",
+    "slug": "reputation-failure",
+    "title": "Reputation Failure: The Limits of Market Discipline in Consumer Markets",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Wake Forest Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2019,
+    "expected_year": null,
+    "preprint_year": 2018,
+    "citation": "Yonathan A. Arbel, Reputation Failure: The Limits of Market Discipline in Consumer Markets, 54 Wake Forest L. Rev. 1239 (2019).",
+    "ssrn_id": "3239995",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://www.wakeforestlawreview.com/wp-content/uploads/2024/04/w03_Arbel.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3239995"
+    ],
+    "previous_titles": [
+      "Reputation Failure: Market Discipline and its Limits"
+    ]
+  },
+  {
+    "paper_id": "ssrn-3015569",
+    "slug": "adminization",
+    "title": "Adminization: Gatekeeping Consumer Contracts",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Vanderbilt Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2018,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Adminization: Gatekeeping Consumer Contracts, 71 Vand. L. Rev. 121 (2018).",
+    "ssrn_id": "3015569",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholarship.law.vanderbilt.edu/vlr/vol71/iss1/2/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3015569"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-3272595",
+    "slug": "reconsidering-civil-justice",
+    "title": "Book Review: Civil Justice Reconsidered: Toward a Less Costly, More Accessible Litigation System",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Civil Justice Quarterly",
+    "type": "review",
+    "status": "published",
+    "publication_year": 2018,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Book Review: Civil Justice Reconsidered: Toward a Less Costly, More Accessible Litigation System, 37 Civil Justice Quarterly 509 (2018).",
+    "ssrn_id": "3272595",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3272595"
+    ],
+    "previous_titles": [
+      "Book Review: Reconsidering Civil Justice"
+    ]
+  },
+  {
+    "paper_id": "ssrn-2835482",
+    "slug": "tort-reform-backdoor",
+    "title": "Tort Reform through the Backdoor: A Critique of Law and Apologies",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Yotam Kaplan"
+    ],
+    "venue": "Southern California Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2017,
+    "expected_year": null,
+    "preprint_year": 2016,
+    "citation": "Yonathan A. Arbel & Yotam Kaplan, Tort Reform Through the Backdoor: A Critique of Law and Apologies, 90 S. Cal. L. Rev. 1199 (2017).",
+    "ssrn_id": "2835482",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://southerncalifornialawreview.com/wp-content/uploads/2018/01/90_1199.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2835482"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-2820650",
+    "slug": "shielding-assets-lending",
+    "title": "Shielding of Assets and Lending Contracts",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "International Review of Law & Economics",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2016,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Shielding of Assets and Lending Contracts, 48 Int'l Rev. L. & Econ. 26 (2016), https://doi.org/10.1016/j.irle.2016.08.001.",
+    "ssrn_id": "2820650",
+    "doi": "10.1016/j.irle.2016.08.001",
+    "arxiv_id": null,
+    "source_urls": [
+      "https://doi.org/10.1016/j.irle.2016.08.001",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2820650"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "ssrn-1641438",
+    "slug": "contract-remedies",
+    "title": "Contract Remedies in Action: Specific Performance",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "West Virginia Law Review",
+    "type": "article",
+    "status": "published",
+    "publication_year": 2015,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, Contract Remedies in Action: Specific Performance, 118 W. Va. L. Rev. 369 (2015).",
+    "ssrn_id": "1641438",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://researchrepository.wvu.edu/wvlr/vol118/iss1/15/",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1641438"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "israel-asset-freezing",
+    "slug": "israel-asset-freezing",
+    "title": "Israel",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Elad Peled"
+    ],
+    "venue": "Finding, Freezing and Attaching Assets: A Multi-Jurisdictional Handbook (Kluwer Law International)",
+    "type": "chapter",
+    "status": "published",
+    "publication_year": 2016,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan Arbel & Elad Peled, Israel, in Finding, Freezing and Attaching Assets: A Multi-Jurisdictional Handbook (Jacob C. Jørgensen ed., Kluwer Law International 2016).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://scholarship.law.ua.edu/fac_bookchapter/26/"
+    ],
+    "previous_titles": [
+      "Asset Freezing in Israel",
+      "Freezing Assets in Israel"
+    ]
+  },
+  {
+    "paper_id": "execution-enforcement-obligations",
+    "slug": "execution-enforcement-obligations",
+    "title": "The Execution and Enforcement of Private Legal Obligations",
+    "authors": [
+      "Yonathan A. Arbel"
+    ],
+    "venue": "Harvard Law School",
+    "type": "dissertation",
+    "status": "completed",
+    "publication_year": 2015,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonathan A. Arbel, The Execution and Enforcement of Private Legal Obligations (2015) (S.J.D. dissertation, Harvard Law School).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://law.ua.edu/wp-content/uploads/2024/02/Arbel-CV.pdf"
+    ],
+    "previous_titles": []
+  },
+  {
+    "paper_id": "cross-border-mergers-directive",
+    "slug": "cross-border-mergers-directive",
+    "title": "Study on the Application of the Cross-Border Mergers Directive",
+    "authors": [
+      "Bech-Bruun",
+      "Lexidale"
+    ],
+    "venue": "European Commission, Directorate-General for Internal Market and Services",
+    "type": "report",
+    "status": "published",
+    "publication_year": 2013,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Bech-Bruun & Lexidale, Study on the Application of the Cross-Border Mergers Directive (European Commission 2013) (Yonathan Arbel, research team manager).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://op.europa.eu/en/publication-detail/-/publication/0291c60a-df7a-11e5-8fea-01aa75ed71a1"
+    ],
+    "previous_titles": [],
+    "contribution": "Research team manager"
+  },
+  {
+    "paper_id": "information-wants-free",
+    "slug": "information-wants-free",
+    "title": "Information Wants to Be Free: Implementing the Freedom of Information Act in Israel",
+    "authors": [
+      "Yonatan Arbel",
+      "Tehilla Schwartz Altshuler"
+    ],
+    "venue": "Israel Democracy Institute",
+    "type": "report",
+    "status": "published",
+    "publication_year": 2008,
+    "expected_year": null,
+    "preprint_year": null,
+    "citation": "Yonatan Arbel & Tehilla Schwartz Altshuler, Information Wants to Be Free: Implementing the Freedom of Information Act in Israel (Israel Democracy Institute, Policy Paper 74, 2008) (Hebrew).",
+    "ssrn_id": null,
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://en.idi.org.il/publications/8688",
+      "https://en.idi.org.il/media/3506/pp_74.pdf"
+    ],
+    "previous_titles": [],
+    "contribution": "Hebrew; English abstract"
+  },
+  {
+    "paper_id": "ssrn-3452662",
+    "slug": "regulating-information-with-bayesian-audiences",
+    "title": "Regulating Information with Bayesian Audiences",
+    "authors": [
+      "Yonathan A. Arbel",
+      "Murat C. Mungan"
+    ],
+    "venue": "George Mason Law & Economics Research Paper No. 19-28",
+    "type": "working paper",
+    "status": "earlier version",
+    "publication_year": null,
+    "expected_year": null,
+    "preprint_year": 2019,
+    "citation": "Yonathan A. Arbel & Murat C. Mungan, Regulating Information with Bayesian Audiences, George Mason Law & Economics Research Paper No. 19-28 (2019, revised 2020).",
+    "ssrn_id": "3452662",
+    "doi": null,
+    "arxiv_id": null,
+    "source_urls": [
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3452662",
+      "https://scholarship.law.ua.edu/fac_working_papers/14/"
+    ],
+    "previous_titles": [],
+    "version_of": "ssrn-4181890"
+  }
+]

@@ -13,6 +13,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+from scholarship_catalogue import PERSON, WORKS
 
 
 RAW_DEFAULT = "https://raw.githubusercontent.com/yonathanarbel/my-works-for-llm/main/"
@@ -257,7 +258,7 @@ def generate_for_paper(
     rel_summary = f"papers/{paper_id}/summary.md"
     canonical_url = raw_base + rel_summary
     if pages_base:
-        canonical_url = pages_base.rstrip("/") + f"/papers/{paper_id}/"
+        canonical_url = pages_base.rstrip("/") + f"/papers/{WORKS[paper_id]['slug']}/"
 
     dataset_obj: dict[str, Any] = {"@type": "Dataset", "name": dataset_name, "url": dataset_url}
     if isinstance(dataset_doi, str) and dataset_doi.strip():
@@ -288,13 +289,21 @@ def generate_for_paper(
     if same_as:
         schema["sameAs"] = list(dict.fromkeys(same_as))
 
-    year = metadata.get("year")
+    year = metadata.get("publication_year")
     if isinstance(year, int):
         schema["datePublished"] = str(year)
 
     authors_schema = _authors_to_schema(metadata.get("authors"))
     if authors_schema:
+        for author in authors_schema:
+            if author.get("name") in [PERSON["name"], *PERSON["alternateName"], "Yonatan A. Arbel"]:
+                author["@id"] = PERSON["@id"]
         schema["author"] = authors_schema
+    row = WORKS[paper_id]
+    schema["citation"] = row["citation"]
+    schema["creativeWorkStatus"] = row["status"]
+    if row["doi"]:
+        schema["identifier"].append({"@type":"PropertyValue", "propertyID":"DOI", "value":row["doi"]})
 
     if abstract:
         schema["abstract"] = abstract

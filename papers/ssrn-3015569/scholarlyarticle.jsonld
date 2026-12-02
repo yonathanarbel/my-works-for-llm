@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "Arbel_Galley (Do Not Delete) 1/2/2018 4:17 PM",
+  "name": "Adminization: Gatekeeping Consumer Contracts",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3015569"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3015569/",
+  "url": "https://works.battleoftheforms.com/papers/adminization/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,23 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3015569"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3015569",
+    "https://scholarship.law.vanderbilt.edu/vlr/vol71/iss1/2/"
   ],
   "datePublished": "2018",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Adminization: Gatekeeping Consumer Contracts, 71 Vand. L. Rev. 121 (2018).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that the current consumer debt litigation system is failing due to prevalent unmeritorious claims and consumer inability to defend themselves. He proposes \"Adminization,\" where an administrative agency acts as a cost-effective gatekeeper, using sampling and AI to audit lawsuits and levy large fines against those filing baseless claims. This aims to deter abuse, enhance judicial efficiency, and provide meaningful oversight, offering a more just and economically viable solution than existing court-based approaches or proposed reforms like expanded legal aid.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

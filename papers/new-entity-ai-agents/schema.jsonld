@@ -2,18 +2,51 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://works.battleoftheforms.com/#person",
+      "@id": "https://www.wikidata.org/wiki/Q140679377",
       "name": "Yonathan A. Arbel",
+      "alternateName": [
+        "Yonathan Arbel",
+        "Yonatan Arbel"
+      ],
+      "jobTitle": "William Alfred Rose Professor of Law",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Alabama School of Law",
+        "url": "https://law.ua.edu/"
+      },
       "url": "https://yonathanarbel.com/",
       "sameAs": [
-        "https://yonathanarbel.com/",
-        "https://works.battleoftheforms.com/",
-        "https://github.com/yonathanarbel",
+        "https://www.wikidata.org/wiki/Q140679377",
         "https://orcid.org/0000-0003-0770-613X",
-        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
         "https://scholar.google.com/citations?user=8QlkRNMAAAAJ",
-        "https://www.wikidata.org/wiki/Q140679377"
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
+        "https://github.com/yonathanarbel",
+        "https://law.ua.edu/faculty_staff/yonathan-arbel/",
+        "https://law-ai.org/team/yonathan-a-arbel/",
+        "https://openalex.org/A5060293595"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "The Hebrew University of Jerusalem"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harvard University"
+        }
+      ],
+      "knowsAbout": [
+        "Contract law",
+        "Consumer law",
+        "Artificial intelligence and law",
+        "AI governance",
+        "Empirical legal studies"
       ]
     },
     {
@@ -24,6 +57,7 @@
       "author": [
         {
           "@type": "Person",
+          "@id": "https://www.wikidata.org/wiki/Q140679377",
           "name": "Yonathan A. Arbel"
         },
         {
@@ -35,6 +69,7 @@
           "name": "Peter Salib"
         }
       ],
+      "creativeWorkStatus": "published",
       "datePublished": "2026",
       "description": "Proposes a new corporate form, the A-corp (algorithmic corporation), to solve the identification bottleneck for AI agents: humans own, AIs run; builds on the resource constraint thesis and emergent corporate governance to give law leverage over autonomous AI swarms.",
       "keywords": [
@@ -43,39 +78,25 @@
         "regulation"
       ],
       "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license": "https://rightsstatements.org/page/InC/1.0/",
       "url": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/",
       "sameAs": [
         "https://clsbluesky.law.columbia.edu/2026/06/15/why-law-needs-a-new-entity-to-govern-ai-agents/"
       ],
-      "isPartOf": {
-        "@id": "https://works.battleoftheforms.com/#dataset"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://works.battleoftheforms.com/#dataset"
+        },
+        {
+          "@type": "Periodical",
+          "name": "CLS Blue Sky Blog"
+        }
+      ],
       "encoding": [
         {
           "@type": "MediaObject",
           "encodingFormat": "text/markdown",
           "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/index.md"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/fulltext.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/fulltext_clean.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/fulltext_raw.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "application/pdf",
-          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/paper.pdf"
         },
         {
           "@type": "MediaObject",
@@ -90,12 +111,12 @@
         {
           "@type": "MediaObject",
           "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/claims.jsonl"
+          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/propositions.jsonl"
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/qa.jsonl"
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/new-entity-ai-agents/propositions.md"
         }
       ],
       "citation": "Yonathan A. Arbel, Simon Goldstein & Peter Salib, Why Law Needs a New Entity to Govern AI Agents, CLS Blue Sky Blog (2026)."

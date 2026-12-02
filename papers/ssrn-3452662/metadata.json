@@ -1,12 +1,16 @@
 {
-  "title": "ssrn-3452662",
+  "title": "Regulating Information with Bayesian Audiences",
   "slug": "ssrn-3452662",
-  "year": 2020,
+  "year": 2019,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
+    },
+    {
+      "given": "Murat C.",
+      "family": "Mungan"
     }
   ],
   "author_zh": "约纳坦·阿贝尔，美国阿拉巴马大学法学院教授",
@@ -22,5 +26,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": null,
+  "expected_year": null,
+  "preprint_year": 2019,
+  "publication_status": "earlier version",
+  "canonical_slug": "regulating-information-with-bayesian-audiences",
+  "citation": "Yonathan A. Arbel & Murat C. Mungan, Regulating Information with Bayesian Audiences, George Mason Law & Economics Research Paper No. 19-28 (2019, revised 2020).",
+  "ssrn_id": "3452662",
+  "same_as": [
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3452662",
+    "https://scholarship.law.ua.edu/fac_working_papers/14/"
+  ]
 }

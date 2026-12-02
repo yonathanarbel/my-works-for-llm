@@ -2,10 +2,16 @@
   "paper_id": "ai-race-isnt-real",
   "title": "The AI Race Isn’t Real",
   "authors": [
-    "Yonathan A. Arbel",
-    "Matthew Tokson"
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    },
+    {
+      "given": "Matthew",
+      "family": "Tokson"
+    }
   ],
-  "year": "2026",
+  "year": 2026,
   "venue": "Lawfare",
   "abstract": "Argues that the AI race frame is descriptively flawed and normatively dangerous: AI competition has no finish line, knowledge diffusion weakens durable first-mover advantages, and race dynamics can erode safety, destabilize deterrence, and narrow the set of available policy tools.",
   "keywords": [
@@ -61,5 +67,10 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2026,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "ai-race-isnt-real"
 }

@@ -1,12 +1,20 @@
 {
-  "title": "ssrn-4666854",
+  "title": "Systemic Regulation of Artificial Intelligence",
   "slug": "ssrn-4666854",
   "year": 2024,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
+    },
+    {
+      "given": "Matthew",
+      "family": "Tokson"
+    },
+    {
+      "given": "Albert",
+      "family": "Lin"
     }
   ],
   "author_zh": "约纳坦·阿贝尔，美国阿拉巴马大学法学院教授",
@@ -23,7 +31,16 @@
     "法律"
   ],
   "same_as": [
+    "https://arizonastatelawjournal.org/2024/08/22/systemic-regulation-of-artificial-intelligence/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4666854",
     "https://www.wikidata.org/wiki/Q140679404"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2024,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "systemic-regulation-ai",
+  "citation": "Yonathan A. Arbel, Matthew Tokson & Albert Lin, Systemic Regulation of Artificial Intelligence, 56 Ariz. St. L.J. 545 (2024).",
+  "ssrn_id": "4666854"
 }

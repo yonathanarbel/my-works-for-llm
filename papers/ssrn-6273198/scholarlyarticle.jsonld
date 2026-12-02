@@ -12,9 +12,14 @@
       "@type": "PropertyValue",
       "propertyID": "SSRN",
       "value": "6273198"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.70167/WAIG1033"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-6273198/",
+  "url": "https://works.battleoftheforms.com/papers/how-to-count-ais/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,7 +34,9 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6273198"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6273198",
+    "https://reference-global.com/article/10.70167/WAIG1033",
+    "https://arxiv.org/abs/2603.10028"
   ],
   "datePublished": "2026",
   "author": [
@@ -39,7 +46,8 @@
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     },
     {
       "@type": "Person",
@@ -58,6 +66,8 @@
       }
     }
   ],
+  "citation": "Yonathan Arbel, Simon Goldstein & Peter N. Salib, How to Count AIs: Individuation and Liability for AI Agents, 67 B.C. L. Rev. 2577 (2026).",
+  "creativeWorkStatus": "published",
   "abstract": "The Article diagnoses the legal problem of identifying AI agents. It distinguishes thin identification, which ties every AI action to a human principal for accountability, from thick identification, which treats AI agents as persistent units with coherent goals. It proposes the Algorithmic Corporation, or A-corp, as a legal-fictional entity that can own property, contract, and litigate while being run by AIs and owned by humans.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

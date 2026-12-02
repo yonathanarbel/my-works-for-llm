@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-3239995",
+  "title": "Reputation Failure: The Limits of Market Discipline in Consumer Markets",
   "slug": "ssrn-3239995",
-  "year": 2020,
+  "year": 2019,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -22,5 +22,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2019,
+  "expected_year": null,
+  "preprint_year": 2018,
+  "publication_status": "published",
+  "canonical_slug": "reputation-failure",
+  "citation": "Yonathan A. Arbel, Reputation Failure: The Limits of Market Discipline in Consumer Markets, 54 Wake Forest L. Rev. 1239 (2019).",
+  "ssrn_id": "3239995",
+  "same_as": [
+    "https://www.wakeforestlawreview.com/wp-content/uploads/2024/04/w03_Arbel.pdf",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3239995"
+  ]
 }

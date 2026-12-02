@@ -1,7 +1,7 @@
 {
   "title": "Generative Interpretation",
   "slug": "ssrn-4526219",
-  "year": 2023,
+  "year": 2024,
   "authors": [
     {
       "given": "Yonathan A.",
@@ -32,7 +32,17 @@
     "法律"
   ],
   "same_as": [
+    "https://nyulawreview.org/issues/volume-99-number-2/generative-interpretation/",
+    "https://arxiv.org/abs/2308.06907",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4526219",
     "https://www.wikidata.org/wiki/Q140679397"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2024,
+  "expected_year": null,
+  "preprint_year": 2023,
+  "publication_status": "published",
+  "canonical_slug": "generative-interpretation",
+  "citation": "Yonathan A. Arbel & David A. Hoffman, Generative Interpretation, 99 N.Y.U. L. Rev. 451 (2024).",
+  "ssrn_id": "4526219"
 }

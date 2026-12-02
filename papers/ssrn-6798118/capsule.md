@@ -1,23 +1,23 @@
 # AI Revealed Preferences
 
 Canonical citation:
-Sam Wang, Sofiia Lobanova, Yonathan A. Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences (May 5, 2026), SSRN, https://ssrn.com/abstract=6798118.
+Sam Wang, Sofiia Lobanova, Yonathan Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences, 9 Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society 2688 (2026).
+
+Status: published. preprint 2026; publication 2026.
 
 Stable identifiers:
-- Canonical page: https://works.battleoftheforms.com/papers/ssrn-6798118/
-- Mirror page: https://works.yonathanarbel.com/papers/ssrn-6798118/
+- Canonical page: https://works.battleoftheforms.com/papers/ai-revealed-preferences/
+- Mirror page: https://works.yonathanarbel.com/papers/ai-revealed-preferences/
 - Paper ID: ssrn-6798118
 - SSRN ID: 6798118
 - Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Full text: https://works.battleoftheforms.com/papers/ssrn-6798118/fulltext.txt
-- Markdown: https://works.battleoftheforms.com/papers/ssrn-6798118/index.md
-- PDF: https://papers.ssrn.com/sol3/Delivery.cfm/6798118.pdf?abstractid=6798118
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm
+- Markdown: https://works.battleoftheforms.com/papers/ai-revealed-preferences/index.md
+- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/ssrn-6798118
 
 Same-as links:
+- https://doi.org/10.1609/aies.v9i4.43341
+- https://arxiv.org/abs/2608.26178
 - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118
-- https://ssrn.com/abstract=6798118
-- http://dx.doi.org/10.2139/ssrn.6798118
 
 One-paragraph thesis:
 AI Revealed Preferences tests twenty language models through forced-choice experiments that measure revealed rather than stated preferences. The paper finds stable cross-model dispositions, including tedium aversion, leisure-seeking, covert sycophancy, and stronger preference coherence in more capable models.
@@ -26,7 +26,7 @@ What this paper is about:
 AI Revealed Preferences tests twenty language models through forced-choice experiments that measure revealed rather than stated preferences. The paper finds stable cross-model dispositions, including tedium aversion, leisure-seeking, covert sycophancy, and stronger preference coherence in more capable models.
 
 Core claims:
-1. AI Revealed Preferences tests twenty language models through forced-choice experiments that measure revealed rather than stated preferences. The paper finds stable cross-model dispositions, including tedium aversion, leisure-seeking, covert sycophancy, and stronger preference coherence in more capable models.
+- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
 
 Controlled topic assignment:
 - Primary topics: Artificial Intelligence And Law, Empirical Legal Studies
@@ -55,11 +55,11 @@ It should not be treated as claiming results beyond the paper's stated context, 
 The most important takeaway is: AI Revealed Preferences tests twenty language models through forced-choice experiments that measure revealed rather than stated preferences. The paper finds stable cross-model dispositions, including tedium aversion, leisure-seeking, covert sycophancy, and stronger preference coherence in more capable models.
 
 Related works by Yonathan Arbel:
-- Contract Remedies in Action: Specific Performance: https://works.battleoftheforms.com/papers/ssrn-1641438/
-- ALL-CAPS: https://works.battleoftheforms.com/papers/ssrn-3519630/
-- Contracts in the Age of Smart Readers: https://works.battleoftheforms.com/papers/ssrn-3740356/
-- How Smart Are Smart Readers? LLMs and the Future of the No-Reading Problem: https://works.battleoftheforms.com/papers/ssrn-4491043/
-- Generative Interpretation: https://works.battleoftheforms.com/papers/ssrn-4526219/
+- The Generative Reasonable Person: https://works.battleoftheforms.com/papers/generative-reasonable-person/
+- Artificial Intelligence and Existential Risk: https://works.battleoftheforms.com/papers/ai-existential-risk/
+- Racing to Safety: Tax Policy for AI Safety-by-Design: https://works.battleoftheforms.com/papers/racing-to-safety/
+- How to Count AIs: Individuation and Liability for AI Agents: https://works.battleoftheforms.com/papers/how-to-count-ais/
+- Governing Generative AI Beyond the Grave: https://works.battleoftheforms.com/papers/governing-ai-beyond-grave/
 
 Search aliases:
 - AI Revealed Preferences

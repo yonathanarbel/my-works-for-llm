@@ -2,13 +2,28 @@
   "paper_id": "ssrn-6798118",
   "title": "AI Revealed Preferences",
   "authors": [
-    "Sam Wang",
-    "Sofiia Lobanova",
-    "Yonathan A. Arbel",
-    "Simon Goldstein",
-    "Peter Salib"
+    {
+      "given": "Sam",
+      "family": "Wang"
+    },
+    {
+      "given": "Sofiia",
+      "family": "Lobanova"
+    },
+    {
+      "given": "Yonathan",
+      "family": "Arbel"
+    },
+    {
+      "given": "Simon",
+      "family": "Goldstein"
+    },
+    {
+      "given": "Peter",
+      "family": "Salib"
+    }
   ],
-  "year": "2026",
+  "year": 2026,
   "venue": "SSRN",
   "abstract": "AI Revealed Preferences tests twenty language models through forced-choice experiments that measure revealed rather than stated preferences. The paper finds stable cross-model dispositions, including tedium aversion, leisure-seeking, covert sycophancy, and stronger preference coherence in more capable models.",
   "keywords": [
@@ -39,14 +54,14 @@
     "defamation-and-speech"
   ],
   "topic_confidence": "human-curated-seed",
-  "citation": "Sam Wang, Sofiia Lobanova, Yonathan A. Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences (May 5, 2026), SSRN, https://ssrn.com/abstract=6798118.",
+  "citation": "Sam Wang, Sofiia Lobanova, Yonathan Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences, 9 Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society 2688 (2026).",
   "canonical_url": "https://works.battleoftheforms.com/papers/ssrn-6798118/",
   "mirror_url": "https://works.yonathanarbel.com/papers/ssrn-6798118/",
   "ssrn_id": "6798118",
   "same_as": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118",
-    "https://ssrn.com/abstract=6798118",
-    "http://dx.doi.org/10.2139/ssrn.6798118"
+    "https://doi.org/10.1609/aies.v9i4.43341",
+    "https://arxiv.org/abs/2608.26178",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118"
   ],
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "files": {
@@ -89,5 +104,11 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2026,
+  "expected_year": null,
+  "preprint_year": 2026,
+  "publication_status": "published",
+  "canonical_slug": "ai-revealed-preferences",
+  "doi": "10.1609/aies.v9i4.43341"
 }

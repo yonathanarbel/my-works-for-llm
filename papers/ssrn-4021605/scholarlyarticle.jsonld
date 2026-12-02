@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "A Status Theory of Defamation Law",
+  "name": "A Social Status Theory of Defamation Law",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "4021605"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4021605/",
+  "url": "https://works.battleoftheforms.com/papers/status-theory-defamation/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,8 +29,19 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4021605"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4021605",
+    "https://escholarship.org/uc/item/31d979db"
   ],
+  "datePublished": "2024",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    }
+  ],
+  "citation": "Yonathan A. Arbel, A Status Theory of Defamation Law (Alabama Working Paper Series 2022).",
+  "creativeWorkStatus": "published",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "encoding": [
     {

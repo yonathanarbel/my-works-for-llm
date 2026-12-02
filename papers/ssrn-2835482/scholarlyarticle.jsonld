@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "VILLANOVA",
+  "name": "Tort Reform through the Backdoor: A Critique of Law and Apologies",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "2835482"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-2835482/",
+  "url": "https://works.battleoftheforms.com/papers/tort-reform-backdoor/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,27 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2835482"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2835482",
+    "https://southerncalifornialawreview.com/wp-content/uploads/2018/01/90_1199.pdf"
   ],
-  "datePublished": "2016",
+  "datePublished": "2017",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Yotam Kaplan"
     }
   ],
+  "citation": "Yonathan A. Arbel & Yotam Kaplan, Tort Reform Through the Backdoor: A Critique of Law and Apologies, 90 S. Cal. L. Rev. 1199 (2017).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that commercial interests and tort reformers are using apology laws—which make apologies inadmissible in court—as a potent new tool to advance their agenda. By skillfully co-opting the positive language of apologies, they've effectively garnered widespread support from legislators and even traditional opponents of tort reform, leading to the broad adoption of these laws.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

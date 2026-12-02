@@ -2,11 +2,20 @@
   "paper_id": "false-choice-ai",
   "title": "The False Choice in the Debate Over Artificial Intelligence Regulation",
   "authors": [
-    "Yonathan A. Arbel",
-    "Matthew Tokson",
-    "Albert Lin"
+    {
+      "given": "Matthew",
+      "family": "Tokson"
+    },
+    {
+      "given": "Yonathan",
+      "family": "Arbel"
+    },
+    {
+      "given": "Albert",
+      "family": "Lin"
+    }
   ],
-  "year": "2024",
+  "year": 2024,
   "venue": "Lawfare",
   "abstract": "Effective AI governance cannot be reduced to a single harm timeline; serious present-day harms and longer-run catastrophic risks push toward systemic oversight across the AI lifecycle.",
   "keywords": [
@@ -19,7 +28,7 @@
   "mention_topics": [],
   "not_topics": [],
   "topic_confidence": "human-curated-seed",
-  "citation": "Yonathan A. Arbel, Matthew Tokson & Albert Lin, The False Choice in the Debate Over Artificial Intelligence Regulation, Lawfare (2024).",
+  "citation": "Matthew Tokson, Yonathan Arbel & Albert Lin, The False Choice in the Debate Over Artificial Intelligence Regulation, Lawfare (2024).",
   "canonical_url": "https://works.battleoftheforms.com/papers/false-choice-ai/",
   "mirror_url": "https://works.yonathanarbel.com/papers/false-choice-ai/",
   "ssrn_id": null,
@@ -62,5 +71,10 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2024,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "false-choice-ai"
 }

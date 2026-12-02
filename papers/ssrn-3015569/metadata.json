@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-3015569",
+  "title": "Adminization: Gatekeeping Consumer Contracts",
   "slug": "ssrn-3015569",
   "year": 2018,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -22,5 +22,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2018,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "adminization",
+  "citation": "Yonathan A. Arbel, Adminization: Gatekeeping Consumer Contracts, 71 Vand. L. Rev. 121 (2018).",
+  "ssrn_id": "3015569",
+  "same_as": [
+    "https://scholarship.law.vanderbilt.edu/vlr/vol71/iss1/2/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3015569"
+  ]
 }

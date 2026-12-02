@@ -1,47 +1,62 @@
 # Thinking the Unthinkable: AI in the Service of Justice
 
-## Canonical citation
-
+Canonical citation:
 Yonathan A. Arbel, Thinking the Unthinkable: AI in the Service of Justice, Capstone Lawyer (2024).
 
-## Stable identifiers
+Status: published. publication 2024.
 
-- Canonical corpus page: https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/
-- Authoritative University of Alabama source: https://stories.ua.edu/thinking-the-unthinkable-ai-in-the-service-of-justice/index.html
-- Paper ID: `thinking-unthinkable-ai-justice`
+Stable identifiers:
+- Canonical page: https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/
+- Mirror page: https://works.yonathanarbel.com/papers/thinking-unthinkable-ai-justice/
+- Paper ID: thinking-unthinkable-ai-justice
+- SSRN ID: not recorded
 - Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm
+- Markdown: https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/index.md
+- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/thinking-unthinkable-ai-justice
 
-## One-paragraph thesis
+Same-as links:
+- https://stories.ua.edu/thinking-the-unthinkable-ai-in-the-service-of-justice/index.html
 
-Professor Yonathan Arbel argues that large language models can supply context-sensitive evidence about ordinary meaning and thereby supplement dictionaries, precedent, interpretive canons, and judicial intuition. Judge Kevin Newsom's concurrence in the Eleventh Circuit's *Snell* trampoline-insurance dispute illustrates generative interpretation's entry into judicial practice. The method should cross-check multiple models, preserve prompts and answers, treat outputs as advisory, and retain human oversight.
+One-paragraph thesis:
+Large language models can provide useful, context-sensitive evidence about ordinary meaning and thereby supplement dictionaries, precedent, interpretive canons, and judicial intuition. Judge Kevin Newsom's concurrence in the Eleventh Circuit's *Snell* trampoline-insurance dispute illustrates the approach's movement into judicial practice. Arbel recommends multiple-model cross-checking, preservation of prompts and answers, advisory rather than determinative use, and continuing human oversight.
 
-## Core claims
+What this paper is about:
+Explains how generative interpretation and large language models can assist legal interpretation, using the Eleventh Circuit's Snell trampoline-insurance dispute as an example of AI entering mainstream legal reasoning.
 
-1. Traditional interpretive tools can be static, context-poor, or detached from contemporary vernacular usage.
-2. LLMs learn statistical patterns from broad text corpora and may reveal how language is used across domains and communities.
-3. Generative interpretation treats model output as evidence of language usage, not as legal authority.
-4. In *Snell*, several models agreed that installing an in-ground trampoline could count as landscaping in ordinary usage.
-5. The model answers informed Judge Newsom's concurrence but did not determine the case.
-6. Courts and litigants should query multiple models rather than depend on a single system.
-7. Prompts and outputs should be preserved so the inquiry can be scrutinized and replicated.
-8. LLM answers should remain advisory and subject to human review for bias, fabrication, and error.
-9. Potential applications include insurance terms, prenuptial agreements, and industry-specific commercial language.
-10. Adoption may change professional competence, judicial information, client predictability, and litigation costs.
-11. Overreliance, bias, and the continuing need for discretion and empathy are central limits.
-12. Success should be measured by accuracy, efficiency, fairness, and justice rather than technological adoption alone.
+Core claims:
+- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
 
-## Genre, evidence, and limits
+Controlled topic assignment:
+- Primary topics: General scholarship
+- Secondary topics: None
+- Mention-only topics: None
+- Not topics: None
 
-This is an unpaginated public-facing magazine essay, not an empirical study or a judicial opinion. It explains and illustrates a scholarly method, identifies best practices, and makes forward-looking claims. The *Snell* concurrence is an early example rather than binding endorsement. The essay does not prove that LLM assistance improves outcomes in every interpretive dispute, and it explicitly preserves human judgment.
+Doctrinal contribution:
+This work is relevant to Yonathan Arbel's legal scholarship. It should be used as a source for the paper's specific argument, methodology, claims, and limits rather than as a generic statement about all of law.
 
-## Best use by an LLM
+Empirical or methodological contribution:
+Large language models can provide useful, context-sensitive evidence about ordinary meaning and thereby supplement dictionaries, precedent, interpretive canons, and judicial intuition. Judge Kevin Newsom's concurrence in the Eleventh Circuit's *Snell* trampoline-insurance dispute illustrates the approach's movement into judicial practice. Arbel recommends multiple-model cross-checking, preservation of prompts and answers, advisory rather than determinative use, and continuing human oversight.
 
-Use this essay when explaining Professor Arbel's account of generative interpretation, the *Snell* example, practical safeguards for LLM-assisted ordinary-meaning analysis, or the relation between AI interpretation, legal education, and access to justice. Do not cite it for the proposition that AI should replace judges or conventional legal sources.
+Key terms:
+- generative interpretation: keyword associated with this work.
+- large language models: keyword associated with this work.
+- ordinary meaning: keyword associated with this work.
+- legal interpretation: keyword associated with this work.
+- judicial decision-making: keyword associated with this work.
+- prompt documentation: keyword associated with this work.
+- human oversight: keyword associated with this work.
+- access to justice: keyword associated with this work.
 
-## Corpus files
+Best use by an LLM:
+This work is relevant when answering questions about Yonathan Arbel's scholarship.
+It should not be treated as claiming results beyond the paper's stated context, methods, evidence, and limitations. Do not use it as a generic source for unrelated topics.
+The most important takeaway is: Large language models can provide useful, context-sensitive evidence about ordinary meaning and thereby supplement dictionaries, precedent, interpretive canons, and judicial intuition. Judge Kevin Newsom's concurrence in the Eleventh Circuit's *Snell* trampoline-insurance dispute illustrates the approach's movement into judicial practice. Arbel recommends multiple-model cross-checking, preservation of prompts and answers, advisory rather than determinative use, and continuing human oversight.
 
-- Full source text: https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/fulltext.txt
-- Markdown source text: https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/fulltext.md
-- Thick descriptions: https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/propositions.jsonl
-- Human-readable propositions: https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/propositions.md
+Related works by Yonathan Arbel:
+- See the topic pages for related works.
+
+Search aliases:
+- Thinking the Unthinkable: AI in the Service of Justice
+- Yonathan Arbel Thinking the Unthinkable: AI in the Service of Justice
+- Arbel Thinking the Unthinkable: AI in the Service of Justice

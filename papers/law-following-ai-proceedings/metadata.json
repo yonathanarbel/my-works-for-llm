@@ -2,10 +2,140 @@
   "paper_id": "law-following-ai-proceedings",
   "title": "Proceedings of the 2025 Workshop on Law-Following AI",
   "authors": [
-    "Yonathan A. Arbel",
-    "multiple authors"
+    {
+      "given": "Cullen",
+      "family": "O'Keefe"
+    },
+    {
+      "given": "Christoph",
+      "family": "Winter"
+    },
+    {
+      "given": "Matthijs M.",
+      "family": "Maas"
+    },
+    {
+      "given": "Janna",
+      "family": "Tay"
+    },
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    },
+    {
+      "given": "Katie",
+      "family": "Atkinson"
+    },
+    {
+      "given": "Sebastian",
+      "family": "Benthall"
+    },
+    {
+      "given": "Jack",
+      "family": "Boeglin"
+    },
+    {
+      "given": "Claire",
+      "family": "Boine"
+    },
+    {
+      "given": "Thomas",
+      "family": "Burri"
+    },
+    {
+      "given": "Nicholas",
+      "family": "Caputo"
+    },
+    {
+      "given": "Karni",
+      "family": "Chagal-Feferkorn"
+    },
+    {
+      "given": "Alan",
+      "family": "Chan"
+    },
+    {
+      "given": "Inyoung",
+      "family": "Cheong"
+    },
+    {
+      "given": "Mihailis",
+      "family": "Diamantis"
+    },
+    {
+      "given": "Talita",
+      "family": "Dias"
+    },
+    {
+      "given": "Michael",
+      "family": "Dorff"
+    },
+    {
+      "given": "Kevin",
+      "family": "Frazier"
+    },
+    {
+      "given": "Neel",
+      "family": "Guha"
+    },
+    {
+      "given": "Julius",
+      "family": "Hattingh"
+    },
+    {
+      "given": "Maarten",
+      "family": "Herbosch"
+    },
+    {
+      "given": "Apostolos",
+      "family": "Latsonas"
+    },
+    {
+      "given": "Dan",
+      "family": "Linna"
+    },
+    {
+      "given": "Anat",
+      "family": "Lior"
+    },
+    {
+      "given": "Jakob",
+      "family": "Merane"
+    },
+    {
+      "given": "Sunayana",
+      "family": "Rane"
+    },
+    {
+      "given": "Peter N.",
+      "family": "Salib"
+    },
+    {
+      "given": "Holli",
+      "family": "Sargeant"
+    },
+    {
+      "given": "Daniel",
+      "family": "Schwarcz"
+    },
+    {
+      "given": "Niloufer",
+      "family": "Selvadurai"
+    },
+    {
+      "given": "Henry A.",
+      "family": "Thompson"
+    },
+    {
+      "given": "Paul",
+      "family": "Weitzel"
+    },
+    {
+      "given": "Spencer",
+      "family": "Williams"
+    }
   ],
-  "year": "2026",
+  "year": 2026,
   "venue": "Lawfare",
   "abstract": "A report from the inaugural Workshop on Law-Following AI synthesizing research themes on AI agents designed to refuse illegal orders or illegal means, including liability, automated legal reasoning and evaluation, automated compliance, AI-agent standards of care, fiduciary framings, AI mental states, legal status, and international humanitarian law.",
   "keywords": [
@@ -23,6 +153,7 @@
   "mirror_url": "https://works.yonathanarbel.com/papers/law-following-ai-proceedings/",
   "ssrn_id": null,
   "same_as": [
+    "https://law-ai.org/proceedings-of-the-2025-workshop-on-law-following-ai/",
     "https://www.lawfaremedia.org/article/proceedings-of-the-2025-workshop-on-law-following-ai",
     "https://s3.documentcloud.org/documents/28104532/proceedings-of-the-2025-workshop-on-law-following-ai-1.pdf"
   ],
@@ -62,5 +193,10 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2026,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "law-following-ai-proceedings"
 }

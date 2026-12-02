@@ -2,18 +2,51 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://works.battleoftheforms.com/#person",
+      "@id": "https://www.wikidata.org/wiki/Q140679377",
       "name": "Yonathan A. Arbel",
+      "alternateName": [
+        "Yonathan Arbel",
+        "Yonatan Arbel"
+      ],
+      "jobTitle": "William Alfred Rose Professor of Law",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Alabama School of Law",
+        "url": "https://law.ua.edu/"
+      },
       "url": "https://yonathanarbel.com/",
       "sameAs": [
-        "https://yonathanarbel.com/",
-        "https://works.battleoftheforms.com/",
-        "https://github.com/yonathanarbel",
+        "https://www.wikidata.org/wiki/Q140679377",
         "https://orcid.org/0000-0003-0770-613X",
-        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
         "https://scholar.google.com/citations?user=8QlkRNMAAAAJ",
-        "https://www.wikidata.org/wiki/Q140679377"
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
+        "https://github.com/yonathanarbel",
+        "https://law.ua.edu/faculty_staff/yonathan-arbel/",
+        "https://law-ai.org/team/yonathan-a-arbel/",
+        "https://openalex.org/A5060293595"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "The Hebrew University of Jerusalem"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harvard University"
+        }
+      ],
+      "knowsAbout": [
+        "Contract law",
+        "Consumer law",
+        "Artificial intelligence and law",
+        "AI governance",
+        "Empirical legal studies"
       ]
     },
     {
@@ -24,6 +57,7 @@
       "author": [
         {
           "@type": "Person",
+          "@id": "https://www.wikidata.org/wiki/Q140679377",
           "name": "Yonathan A. Arbel"
         },
         {
@@ -35,6 +69,7 @@
           "name": "Peter Salib"
         }
       ],
+      "creativeWorkStatus": "published",
       "datePublished": "2026",
       "description": "Letter to the editor responding to Yuval Noah Harari's objection to AI legal personhood. Argues that AI agents pursuing long-term goals can be disciplined through resource constraint: A-corps make agents visible and governable by giving the state the ability to see, tax, and seize their assets — legal personhood as a leash, not a master key.",
       "keywords": [
@@ -43,39 +78,25 @@
         "regulation"
       ],
       "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license": "https://rightsstatements.org/page/InC/1.0/",
       "url": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/",
       "sameAs": [
         "https://www.ft.com/content/9451b5e9-035e-46e4-bafd-ede04dd13d8b"
       ],
-      "isPartOf": {
-        "@id": "https://works.battleoftheforms.com/#dataset"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://works.battleoftheforms.com/#dataset"
+        },
+        {
+          "@type": "Periodical",
+          "name": "Financial Times"
+        }
+      ],
       "encoding": [
         {
           "@type": "MediaObject",
           "encodingFormat": "text/markdown",
           "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/index.md"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/fulltext.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/fulltext_clean.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/fulltext_raw.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "application/pdf",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/paper.pdf"
         },
         {
           "@type": "MediaObject",
@@ -90,12 +111,12 @@
         {
           "@type": "MediaObject",
           "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/claims.jsonl"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/propositions.jsonl"
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/qa.jsonl"
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/propositions.md"
         }
       ],
       "citation": "Yonathan A. Arbel, Simon Goldstein & Peter Salib, Letter: What Happens Once You Give AI Agents Legal Identity, Financial Times (2026)."

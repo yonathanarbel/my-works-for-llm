@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "How Smart Are Smart Readers? LLMs and the Future of the",
+  "name": "How Smart Are Smart Readers? LLMs and the Future of the No-Reading Problem",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -12,9 +12,14 @@
       "@type": "PropertyValue",
       "propertyID": "SSRN",
       "value": "4491043"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.1017/9781009279079.019"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4491043/",
+  "url": "https://works.battleoftheforms.com/papers/how-smart-readers/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +34,27 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4491043"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4491043",
+    "https://www.cambridge.org/core/books/cambridge-handbook-of-emerging-issues-at-the-intersection-of-commercial-law-and-technology/how-smart-are-smart-readers-llms-and-the-future-of-the-noreading-problem/BC0FA4007B2FD994C0697060A69648E9"
   ],
-  "datePublished": "2024",
+  "datePublished": "2025",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Shmuel (Samuel) I. Becher"
     }
   ],
+  "citation": "Yonathan A. Arbel & Shmuel (Samuel) I. Becher, How Smart Are Smart Readers? LLMs and the Future of the No-Reading Problem, in The Cambridge Handbook of Emerging Issues at the Intersection of Commercial Law and Technology 336 (Stacy-Ann Elvy & Nancy S. Kim eds., 2025).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that Large Language Models (LLMs) as 'smart readers' can significantly simplify complex contracts, reducing length and improving readability to empower consumers against the 'no-reading problem.' While not flawless—sometimes misinterpreting legal terms or omitting information, thus not replacing lawyers—they offer a scalable solution for daily transactions. Arbel concludes these tools mark a significant improvement, potentially revolutionizing consumer contracting and necessitating a paradigm shift in law and policy, despite needing to address accuracy and bias concerns.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

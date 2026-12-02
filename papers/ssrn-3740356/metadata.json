@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-3740356",
+  "title": "Contracts in the Age of Smart Readers",
   "slug": "ssrn-3740356",
   "year": 2022,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     },
@@ -27,5 +27,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2022,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "contracts-smart-readers",
+  "citation": "Yonathan A. Arbel & Shmuel I. Becher, Contracts in the Age of Smart Readers, 90 Geo. Wash. L. Rev. 83 (2022).",
+  "ssrn_id": "3740356",
+  "same_as": [
+    "https://www.gwlr.org/contracts-in-the-age-of-smart-readers/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3740356"
+  ]
 }

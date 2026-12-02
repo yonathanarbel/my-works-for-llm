@@ -2,36 +2,70 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://works.battleoftheforms.com/#person",
+      "@id": "https://www.wikidata.org/wiki/Q140679377",
       "name": "Yonathan A. Arbel",
+      "alternateName": [
+        "Yonathan Arbel",
+        "Yonatan Arbel"
+      ],
+      "jobTitle": "William Alfred Rose Professor of Law",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Alabama School of Law",
+        "url": "https://law.ua.edu/"
+      },
       "url": "https://yonathanarbel.com/",
       "sameAs": [
-        "https://yonathanarbel.com/",
-        "https://works.battleoftheforms.com/",
-        "https://github.com/yonathanarbel",
+        "https://www.wikidata.org/wiki/Q140679377",
         "https://orcid.org/0000-0003-0770-613X",
-        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
         "https://scholar.google.com/citations?user=8QlkRNMAAAAJ",
-        "https://www.wikidata.org/wiki/Q140679377"
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
+        "https://github.com/yonathanarbel",
+        "https://law.ua.edu/faculty_staff/yonathan-arbel/",
+        "https://law-ai.org/team/yonathan-a-arbel/",
+        "https://openalex.org/A5060293595"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "The Hebrew University of Jerusalem"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harvard University"
+        }
+      ],
+      "knowsAbout": [
+        "Contract law",
+        "Consumer law",
+        "Artificial intelligence and law",
+        "AI governance",
+        "Empirical legal studies"
       ]
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://works.battleoftheforms.com/papers/ssrn-6288138/#article",
+      "@id": "https://works.battleoftheforms.com/papers/ai-existential-risk/#article",
       "headline": "Artificial Intelligence and Existential Risk",
       "name": "Artificial Intelligence and Existential Risk",
       "author": [
         {
           "@type": "Person",
-          "name": "Matthew J. Tokson"
+          "name": "Matthew Tokson"
         },
         {
           "@type": "Person",
+          "@id": "https://www.wikidata.org/wiki/Q140679377",
           "name": "Yonathan A. Arbel"
         }
       ],
-      "datePublished": "2026",
+      "creativeWorkStatus": "forthcoming",
       "description": "Artificial Intelligence and Existential Risk brings existential AI risk into mainstream legal scholarship. It classifies existential AI risks into human-directed risks, accident risks, and loss-of-control risks, argues that legal institutions should make these risks legible under uncertainty, critiques the AI arms-race metaphor, and proposes adaptive regulation that preserves policy optionality while responding to non-trivial catastrophic risk.",
       "keywords": [
         "AI existential risk",
@@ -47,36 +81,55 @@
         "Artificial Intelligence And Law"
       ],
       "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "url": "https://works.battleoftheforms.com/papers/ssrn-6288138/",
+      "license": "https://rightsstatements.org/page/InC/1.0/",
+      "url": "https://works.battleoftheforms.com/papers/ai-existential-risk/",
       "sameAs": [
-        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288138",
-        "https://ssrn.com/abstract=6288138",
-        "http://dx.doi.org/10.2139/ssrn.6288138"
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288138"
       ],
-      "isPartOf": {
-        "@id": "https://works.battleoftheforms.com/#dataset"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://works.battleoftheforms.com/#dataset"
+        },
+        {
+          "@type": "Periodical",
+          "name": "Connecticut Law Review"
+        }
+      ],
       "encoding": [
         {
           "@type": "MediaObject",
           "encodingFormat": "text/markdown",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/index.md"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/index.md"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/metadata.json"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "application/ld+json",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/schema.jsonld"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/fulltext.txt"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/fulltext.txt"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/fulltext_clean.txt"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/fulltext_clean.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/fulltext.md"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/fulltext_raw.txt"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/fulltext_raw.txt"
         },
         {
           "@type": "MediaObject",
@@ -85,26 +138,16 @@
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/json",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/metadata.json"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "application/ld+json",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/schema.jsonld"
-        },
-        {
-          "@type": "MediaObject",
           "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/claims.jsonl"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/propositions.jsonl"
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6288138/qa.jsonl"
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-existential-risk/propositions.md"
         }
       ],
-      "citation": "Matthew J. Tokson & Yonathan A. Arbel, Artificial Intelligence and Existential Risk, Connecticut Law Review (2026)."
+      "citation": "Matthew Tokson & Yonathan A. Arbel, Artificial Intelligence and Existential Risk, 59 Conn. L. Rev. (forthcoming 2027)."
     }
   ]
 }

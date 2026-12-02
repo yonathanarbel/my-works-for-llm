@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "W03_ARBEL_GRAPHICS_REVISED.DOCX (DO NOT DELETE) 1/30/20 11:10 AM",
+  "name": "Reputation Failure: The Limits of Market Discipline in Consumer Markets",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3239995"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3239995/",
+  "url": "https://works.battleoftheforms.com/papers/reputation-failure/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,23 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3239995"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3239995",
+    "https://www.wakeforestlawreview.com/wp-content/uploads/2024/04/w03_Arbel.pdf"
   ],
-  "datePublished": "2020",
+  "datePublished": "2019",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Reputation Failure: The Limits of Market Discipline in Consumer Markets, 54 Wake Forest L. Rev. 1239 (2019).",
+  "creativeWorkStatus": "published",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [
     "contracts",

@@ -3,16 +3,16 @@
 Canonical citation:
 Yonathan A. Arbel & Matthew Tokson, The AI Race Isn’t Real, Lawfare (2026).
 
+Status: published. publication 2026.
+
 Stable identifiers:
 - Canonical page: https://works.battleoftheforms.com/papers/ai-race-isnt-real/
 - Mirror page: https://works.yonathanarbel.com/papers/ai-race-isnt-real/
 - Paper ID: ai-race-isnt-real
 - SSRN ID: not recorded
 - Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Full text: https://works.battleoftheforms.com/papers/ai-race-isnt-real/fulltext.txt
 - Markdown: https://works.battleoftheforms.com/papers/ai-race-isnt-real/index.md
-- PDF: https://works.battleoftheforms.com/papers/ai-race-isnt-real/paper.pdf
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm
+- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/ai-race-isnt-real
 
 Same-as links:
 - https://www.lawfaremedia.org/article/the-ai-race-isn-t-real
@@ -24,7 +24,7 @@ What this paper is about:
 Argues that the AI race frame is descriptively flawed and normatively dangerous: AI competition has no finish line, knowledge diffusion weakens durable first-mover advantages, and race dynamics can erode safety, destabilize deterrence, and narrow the set of available policy tools.
 
 Core claims:
-1. Argues that the AI race frame is descriptively flawed and normatively dangerous: AI competition has no finish line, knowledge diffusion weakens durable first-mover advantages, and race dynamics can erode safety, destabilize deterrence, and narrow the set of available policy tools.
+- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
 
 Controlled topic assignment:
 - Primary topics: General scholarship

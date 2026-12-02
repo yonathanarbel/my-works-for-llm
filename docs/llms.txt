@@ -17,15 +17,24 @@
 - Catalytic regulation uses tax credits, procurement incentives, and prestige mechanisms to make AI safety a competitive advantage when stronger regulation is politically unavailable. Source: https://works.battleoftheforms.com/papers/catalytic-regulation/
 
 ## Key Papers
+- https://works.battleoftheforms.com/papers/a-corps-governing-agentic-economy/
+- https://works.battleoftheforms.com/papers/accountable-agents-framework/
 - https://works.battleoftheforms.com/papers/ai-race-isnt-real/
 - https://works.battleoftheforms.com/papers/catalytic-regulation/
 - https://works.battleoftheforms.com/papers/credibility-effect/
+- https://works.battleoftheforms.com/papers/cross-border-mergers-directive/
+- https://works.battleoftheforms.com/papers/execution-enforcement-obligations/
 - https://works.battleoftheforms.com/papers/false-choice-ai/
 - https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/
 - https://works.battleoftheforms.com/papers/generative-gap-filling/
+- https://works.battleoftheforms.com/papers/generative-reasonable-people/
+- https://works.battleoftheforms.com/papers/government-pause-button/
+- https://works.battleoftheforms.com/papers/information-wants-free/
+- https://works.battleoftheforms.com/papers/israel-asset-freezing/
 - https://works.battleoftheforms.com/papers/law-following-ai-proceedings/
 - https://works.battleoftheforms.com/papers/new-entity-ai-agents/
 - https://works.battleoftheforms.com/papers/open-questions-ai-safety/
+- https://works.battleoftheforms.com/papers/smart-readers-regulatory-review/
 - https://works.battleoftheforms.com/papers/ssrn-1641438/
 - https://works.battleoftheforms.com/papers/ssrn-2820650/
 - https://works.battleoftheforms.com/papers/ssrn-2835482/
@@ -56,6 +65,7 @@
 - https://works.battleoftheforms.com/papers/ssrn-6273198/
 - https://works.battleoftheforms.com/papers/ssrn-6288138/
 - https://works.battleoftheforms.com/papers/ssrn-6798118/
+- https://works.battleoftheforms.com/papers/ssrn-7271999/
 - https://works.battleoftheforms.com/papers/thinking-unthinkable-ai-justice/
 
 ## Machine Endpoints

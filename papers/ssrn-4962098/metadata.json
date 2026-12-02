@@ -4,7 +4,7 @@
   "year": 2024,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -29,7 +29,17 @@
     "智能阅读器"
   ],
   "same_as": [
+    "https://doi.org/10.1111/jels.12400",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4962098",
     "https://www.wikidata.org/wiki/Q140679410"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2024,
+  "expected_year": null,
+  "preprint_year": 2024,
+  "publication_status": "published",
+  "canonical_slug": "readability-contracts",
+  "citation": "Yonathan A. Arbel, The Readability of Contracts: Big Data Analysis, 21 J. Empirical Legal Stud. 927 (2024).",
+  "doi": "10.1111/jels.12400",
+  "ssrn_id": "4962098"
 }

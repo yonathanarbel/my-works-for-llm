@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-4809006",
+  "title": "Time and Contract Interpretation: Lessons from Machine Learning",
   "slug": "ssrn-4809006",
-  "year": 2024,
+  "year": 2025,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -22,5 +22,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2025,
+  "expected_year": null,
+  "preprint_year": 2024,
+  "publication_status": "published",
+  "canonical_slug": "time-contract-interpretation",
+  "citation": "Yonathan A. Arbel, Time and Contract Interpretation: Lessons from Machine Learning, in Research Handbook on Law and Time 109, 109–130 (Frank Fagan & Saul Levmore eds., 2025).",
+  "ssrn_id": "4809006",
+  "same_as": [
+    "https://www.e-elgar.com/shop/gbp/research-handbook-on-law-and-time-9781035316755.html",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4809006"
+  ]
 }

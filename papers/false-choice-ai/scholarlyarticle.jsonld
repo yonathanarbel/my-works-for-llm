@@ -26,20 +26,24 @@
   "sameAs": [
     "https://www.lawfaremedia.org/article/the-false-choice-in-the-debate-over-artificial-intelligence-regulation"
   ],
+  "datePublished": "2024",
   "author": [
-    {
-      "@type": "Person",
-      "name": "Yonathan A. Arbel"
-    },
     {
       "@type": "Person",
       "name": "Matthew Tokson"
     },
     {
       "@type": "Person",
+      "name": "Yonathan Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
       "name": "Albert Lin"
     }
   ],
+  "citation": "Matthew Tokson, Yonathan Arbel & Albert Lin, The False Choice in the Debate Over Artificial Intelligence Regulation, Lawfare (2024).",
+  "creativeWorkStatus": "published",
   "abstract": "Effective AI governance cannot be reduced to a single harm timeline; serious present-day harms and longer-run catastrophic risks push toward systemic oversight across the AI lifecycle.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

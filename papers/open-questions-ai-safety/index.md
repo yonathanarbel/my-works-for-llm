@@ -1,7 +1,9 @@
 # Open Questions in Law and AI Safety: An Emerging Research Agenda
 
 Canonical citation:
-Yonathan A. Arbel & multiple authors, Open Questions in Law and AI Safety: An Emerging Research Agenda, Lawfare (2024).
+Yonathan A. Arbel et al., Open Questions in Law and AI Safety: An Emerging Research Agenda, Lawfare (2024).
+
+Status: published. publication 2024.
 
 Stable identifiers:
 - Canonical page: https://works.battleoftheforms.com/papers/open-questions-ai-safety/
@@ -9,10 +11,8 @@ Stable identifiers:
 - Paper ID: open-questions-ai-safety
 - SSRN ID: not recorded
 - Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Full text: https://works.battleoftheforms.com/papers/open-questions-ai-safety/fulltext.txt
 - Markdown: https://works.battleoftheforms.com/papers/open-questions-ai-safety/index.md
-- PDF: https://works.battleoftheforms.com/papers/open-questions-ai-safety/paper.pdf
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm
+- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/open-questions-ai-safety
 
 Same-as links:
 - https://www.lawfaremedia.org/article/open-questions-in-law-and-ai-safety-an-emerging-research-agenda
@@ -24,7 +24,7 @@ What this paper is about:
 Mapping the open questions at the intersection of law and AI safety, from governance design to institutional responses to advanced AI systems.
 
 Core claims:
-1. Mapping the open questions at the intersection of law and AI safety, from governance design to institutional responses to advanced AI systems.
+- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
 
 Controlled topic assignment:
 - Primary topics: General scholarship
@@ -58,15 +58,11 @@ Search aliases:
 
 ## Files
 
-- Full text, clean: https://works.battleoftheforms.com/papers/open-questions-ai-safety/fulltext_clean.txt
-- Full text, raw: https://works.battleoftheforms.com/papers/open-questions-ai-safety/fulltext_raw.txt
-- Full text, compatibility alias: https://works.battleoftheforms.com/papers/open-questions-ai-safety/fulltext.txt
-- PDF: https://works.battleoftheforms.com/papers/open-questions-ai-safety/paper.pdf
+- Markdown index: https://works.battleoftheforms.com/papers/open-questions-ai-safety/index.md
 - Metadata: https://works.battleoftheforms.com/papers/open-questions-ai-safety/metadata.json
 - JSON-LD: https://works.battleoftheforms.com/papers/open-questions-ai-safety/schema.jsonld
-- Claims JSONL: https://works.battleoftheforms.com/papers/open-questions-ai-safety/claims.jsonl
-- Q&A JSONL: https://works.battleoftheforms.com/papers/open-questions-ai-safety/qa.jsonl
+- Evidence-linked propositions: https://works.battleoftheforms.com/papers/open-questions-ai-safety/propositions.md
+- Propositions JSONL: https://works.battleoftheforms.com/papers/open-questions-ai-safety/propositions.jsonl
+- Publication/source: https://www.lawfaremedia.org/article/open-questions-in-law-and-ai-safety-an-emerging-research-agenda
 
 ## Source Summary
-
-Mapping the open questions at the intersection of law and AI safety, from governance design to institutional responses to advanced AI systems.

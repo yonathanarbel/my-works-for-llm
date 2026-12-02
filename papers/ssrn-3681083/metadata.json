@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-3681083",
+  "title": "Slicing Defamation by Contract",
   "slug": "ssrn-3681083",
   "year": 2020,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -22,5 +22,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2020,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "slicing-defamation",
+  "citation": "Yonathan A. Arbel, Slicing Defamation by Contract, U. Chi. L. Rev. Online (Mar. 30, 2020).",
+  "ssrn_id": "3681083",
+  "same_as": [
+    "https://lawreview.uchicago.edu/online-archive/slicing-defamation-contract",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3681083"
+  ]
 }

@@ -1,12 +1,11 @@
 {
-  "title": "Tax Levers for a Safer AI Future",
+  "title": "Racing to Safety: Tax Policy for AI Safety-by-Design",
   "slug": "ssrn-5181207",
-  "year": 2025,
+  "year": 2026,
   "authors": [
     {
       "given": "Mirit",
-      "family": "Eyal",
-      "affiliation": "University of Alabama School of Law"
+      "family": "Eyal-Cohen"
     },
     {
       "given": "Yonathan",
@@ -37,8 +36,19 @@
     "产品认证",
     "创新政策"
   ],
-  "ssrn_id": 5181207,
+  "ssrn_id": "5181207",
   "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5181207",
   "version_note": "The repository PDF is the February 11, 2025 working-paper version titled Tax Levers for a Safer AI Future. SSRN later revised the paper on July 30, 2025 under the title Racing to Safety: Tax Policy for AI Safety-by-Design.",
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2026,
+  "expected_year": null,
+  "preprint_year": 2025,
+  "publication_status": "published",
+  "canonical_slug": "racing-to-safety",
+  "citation": "Mirit Eyal-Cohen & Yonathan A. Arbel, Racing to Safety: Tax Policy for AI Safety-by-Design, 79 SMU L. Rev. 393 (2026).",
+  "doi": "10.25172/smulr.79.2.6",
+  "same_as": [
+    "https://scholar.smu.edu/smulr/vol79/iss2/6/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5181207"
+  ]
 }

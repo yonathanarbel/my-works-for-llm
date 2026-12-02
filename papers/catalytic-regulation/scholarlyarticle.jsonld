@@ -26,12 +26,16 @@
   "sameAs": [
     "https://ai-frontiers.org/articles/catalytic-regulation-incentivizing-safety-during-a-regulatory-drought"
   ],
+  "datePublished": "2026",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan A. Arbel"
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Catalytic Regulation: Incentivizing Safety During a Regulatory Drought, AI Frontiers (2026).",
+  "creativeWorkStatus": "published",
   "abstract": "Catalytic regulation argues for using positive incentives such as tax credits, procurement incentives, and prestige mechanisms to make AI safety a competitive advantage during a period when stronger regulation is politically out of reach.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

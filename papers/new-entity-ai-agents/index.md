@@ -3,16 +3,16 @@
 Canonical citation:
 Yonathan A. Arbel, Simon Goldstein & Peter Salib, Why Law Needs a New Entity to Govern AI Agents, CLS Blue Sky Blog (2026).
 
+Status: published. publication 2026.
+
 Stable identifiers:
 - Canonical page: https://works.battleoftheforms.com/papers/new-entity-ai-agents/
 - Mirror page: https://works.yonathanarbel.com/papers/new-entity-ai-agents/
 - Paper ID: new-entity-ai-agents
 - SSRN ID: not recorded
 - Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Full text: https://works.battleoftheforms.com/papers/new-entity-ai-agents/fulltext.txt
 - Markdown: https://works.battleoftheforms.com/papers/new-entity-ai-agents/index.md
-- PDF: https://works.battleoftheforms.com/papers/new-entity-ai-agents/paper.pdf
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm
+- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/new-entity-ai-agents
 
 Same-as links:
 - https://clsbluesky.law.columbia.edu/2026/06/15/why-law-needs-a-new-entity-to-govern-ai-agents/
@@ -24,7 +24,7 @@ What this paper is about:
 Proposes a new corporate form, the A-corp (algorithmic corporation), to solve the identification bottleneck for AI agents: humans own, AIs run; builds on the resource constraint thesis and emergent corporate governance to give law leverage over autonomous AI swarms.
 
 Core claims:
-1. Proposes a new corporate form, the A-corp (algorithmic corporation), to solve the identification bottleneck for AI agents: humans own, AIs run; builds on the resource constraint thesis and emergent corporate governance to give law leverage over autonomous AI swarms.
+- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
 
 Controlled topic assignment:
 - Primary topics: General scholarship
@@ -59,15 +59,11 @@ Search aliases:
 
 ## Files
 
-- Full text, clean: https://works.battleoftheforms.com/papers/new-entity-ai-agents/fulltext_clean.txt
-- Full text, raw: https://works.battleoftheforms.com/papers/new-entity-ai-agents/fulltext_raw.txt
-- Full text, compatibility alias: https://works.battleoftheforms.com/papers/new-entity-ai-agents/fulltext.txt
-- PDF: https://works.battleoftheforms.com/papers/new-entity-ai-agents/paper.pdf
+- Markdown index: https://works.battleoftheforms.com/papers/new-entity-ai-agents/index.md
 - Metadata: https://works.battleoftheforms.com/papers/new-entity-ai-agents/metadata.json
 - JSON-LD: https://works.battleoftheforms.com/papers/new-entity-ai-agents/schema.jsonld
-- Claims JSONL: https://works.battleoftheforms.com/papers/new-entity-ai-agents/claims.jsonl
-- Q&A JSONL: https://works.battleoftheforms.com/papers/new-entity-ai-agents/qa.jsonl
+- Evidence-linked propositions: https://works.battleoftheforms.com/papers/new-entity-ai-agents/propositions.md
+- Propositions JSONL: https://works.battleoftheforms.com/papers/new-entity-ai-agents/propositions.jsonl
+- Publication/source: https://clsbluesky.law.columbia.edu/2026/06/15/why-law-needs-a-new-entity-to-govern-ai-agents/
 
 ## Source Summary
-
-Proposes a new corporate form, the A-corp (algorithmic corporation), to solve the identification bottleneck for AI agents: humans own, AIs run; builds on the resource constraint thesis and emergent corporate governance to give law leverage over autonomous AI swarms.

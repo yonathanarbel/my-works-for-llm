@@ -2,11 +2,20 @@
   "paper_id": "ft-letter-ai-legal-identity",
   "title": "Letter: What Happens Once You Give AI Agents Legal Identity",
   "authors": [
-    "Yonathan A. Arbel",
-    "Simon Goldstein",
-    "Peter Salib"
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    },
+    {
+      "given": "Simon",
+      "family": "Goldstein"
+    },
+    {
+      "given": "Peter",
+      "family": "Salib"
+    }
   ],
-  "year": "2026",
+  "year": 2026,
   "venue": "Financial Times",
   "abstract": "Letter to the editor responding to Yuval Noah Harari's objection to AI legal personhood. Argues that AI agents pursuing long-term goals can be disciplined through resource constraint: A-corps make agents visible and governable by giving the state the ability to see, tax, and seize their assets — legal personhood as a leash, not a master key.",
   "keywords": [
@@ -63,5 +72,10 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2026,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "ft-letter-ai-legal-identity"
 }

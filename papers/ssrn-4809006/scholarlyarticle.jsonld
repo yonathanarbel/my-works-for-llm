@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "",
+  "name": "Time and Contract Interpretation: Lessons from Machine Learning",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "4809006"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4809006/",
+  "url": "https://works.battleoftheforms.com/papers/time-contract-interpretation/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,23 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4809006"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4809006",
+    "https://www.e-elgar.com/shop/gbp/research-handbook-on-law-and-time-9781035316755.html"
   ],
-  "datePublished": "2024",
+  "datePublished": "2025",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Time and Contract Interpretation: Lessons from Machine Learning, in Research Handbook on Law and Time 109, 109–130 (Frank Fagan & Saul Levmore eds., 2025).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues for critically examining and updating legal doctrines by incorporating factors like time in contract interpretation, the profound societal and legal impacts of AI (including \"AI Lies\" in ssrn-4809006), and economic or behavioral insights into legal practice and individual rights. He challenges static views and advocates for dynamic, context-aware approaches to emerging legal challenges and established principles, from unbundling legal services to understanding copyright in the age of generative AI and the subtleties of price obfuscation and information disclosure.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

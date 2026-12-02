@@ -2,11 +2,20 @@
   "paper_id": "new-entity-ai-agents",
   "title": "Why Law Needs a New Entity to Govern AI Agents",
   "authors": [
-    "Yonathan A. Arbel",
-    "Simon Goldstein",
-    "Peter Salib"
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    },
+    {
+      "given": "Simon",
+      "family": "Goldstein"
+    },
+    {
+      "given": "Peter",
+      "family": "Salib"
+    }
   ],
-  "year": "2026",
+  "year": 2026,
   "venue": "CLS Blue Sky Blog",
   "abstract": "Proposes a new corporate form, the A-corp (algorithmic corporation), to solve the identification bottleneck for AI agents: humans own, AIs run; builds on the resource constraint thesis and emergent corporate governance to give law leverage over autonomous AI swarms.",
   "keywords": [
@@ -63,5 +72,10 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2026,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "new-entity-ai-agents"
 }

@@ -12,9 +12,14 @@
       "@type": "PropertyValue",
       "propertyID": "SSRN",
       "value": "6798118"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.1609/aies.v9i4.43341"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-6798118/",
+  "url": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -30,9 +35,10 @@
   },
   "sameAs": [
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118",
-    "https://ssrn.com/abstract=6798118",
-    "http://dx.doi.org/10.2139/ssrn.6798118"
+    "https://doi.org/10.1609/aies.v9i4.43341",
+    "https://arxiv.org/abs/2608.26178"
   ],
+  "datePublished": "2026",
   "author": [
     {
       "@type": "Person",
@@ -44,7 +50,8 @@
     },
     {
       "@type": "Person",
-      "name": "Yonathan A. Arbel"
+      "name": "Yonathan Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     },
     {
       "@type": "Person",
@@ -55,6 +62,8 @@
       "name": "Peter Salib"
     }
   ],
+  "citation": "Sam Wang, Sofiia Lobanova, Yonathan Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences, 9 Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society 2688 (2026).",
+  "creativeWorkStatus": "published",
   "abstract": "AI Revealed Preferences tests twenty language models through forced-choice experiments that measure revealed rather than stated preferences. The paper finds stable cross-model dispositions, including tedium aversion, leisure-seeking, covert sycophancy, and stronger preference coherence in more capable models.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

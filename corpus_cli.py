@@ -222,12 +222,13 @@ def validate() -> None:
         has_summary = (paper_dir / 'summary.md').exists()
         has_paper = (paper_dir / 'paper.txt').exists()
         
-        if not has_summary and not has_paper:
-            issues.append(f"{paper_id}: Missing both summary.md and paper.txt")
+        has_corpus_text = any((paper_dir / name).is_file() for name in ('fulltext_clean.txt', 'fulltext.txt', 'capsule.md'))
+        if not (has_summary or has_paper or has_corpus_text):
+            issues.append(f"{paper_id}: Missing paper text, capsule, or summary")
         
         # Check if article script exists
         script_path = ARTICLE_SCRIPTS_DIR / f"{paper_id}.py"
-        if not script_path.exists():
+        if (paper_dir / 'paper.py').is_file() and not script_path.exists():
             issues.append(f"{paper_id}: Missing article script")
         
         # Check metadata format

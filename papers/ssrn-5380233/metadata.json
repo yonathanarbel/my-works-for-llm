@@ -1,9 +1,9 @@
 {
   "title": "Governing Generative AI Beyond the Grave",
   "slug": "ssrn-5380233",
-  "ssrn_id": 5380233,
+  "ssrn_id": "5380233",
   "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5380233",
-  "year": 2026,
+  "year": 2025,
   "authors": [
     {
       "given": "Alberto B.",
@@ -27,5 +27,14 @@
     "probate",
     "digital dignity"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": null,
+  "expected_year": 2026,
+  "preprint_year": 2025,
+  "publication_status": "forthcoming",
+  "canonical_slug": "governing-ai-beyond-grave",
+  "citation": "Alberto B. Lopez & Yonathan Arbel, Governing Generative AI Beyond the Grave, 53 Fla. St. U. L. Rev. (forthcoming 2026).",
+  "same_as": [
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5380233"
+  ]
 }

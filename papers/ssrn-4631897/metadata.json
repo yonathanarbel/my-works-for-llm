@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-4631897",
+  "title": "On the Scales of Private Law: Nano Contracts",
   "slug": "ssrn-4631897",
   "year": 2023,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -22,5 +22,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2023,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "nano-contracts",
+  "citation": "Yonathan A. Arbel, On the Scales of Private Law: Nano Contracts, 37 Harv. J.L. & Tech. 151 (2023).",
+  "ssrn_id": "4631897",
+  "same_as": [
+    "https://jolt.law.harvard.edu/assets/articlePDFs/v37/4-Arbel-On-the-Scales-of-Private-Law.pdf",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4631897"
+  ]
 }

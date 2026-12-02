@@ -2,18 +2,51 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://works.battleoftheforms.com/#person",
+      "@id": "https://www.wikidata.org/wiki/Q140679377",
       "name": "Yonathan A. Arbel",
+      "alternateName": [
+        "Yonathan Arbel",
+        "Yonatan Arbel"
+      ],
+      "jobTitle": "William Alfred Rose Professor of Law",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Alabama School of Law",
+        "url": "https://law.ua.edu/"
+      },
       "url": "https://yonathanarbel.com/",
       "sameAs": [
-        "https://yonathanarbel.com/",
-        "https://works.battleoftheforms.com/",
-        "https://github.com/yonathanarbel",
+        "https://www.wikidata.org/wiki/Q140679377",
         "https://orcid.org/0000-0003-0770-613X",
-        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
         "https://scholar.google.com/citations?user=8QlkRNMAAAAJ",
-        "https://www.wikidata.org/wiki/Q140679377"
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
+        "https://github.com/yonathanarbel",
+        "https://law.ua.edu/faculty_staff/yonathan-arbel/",
+        "https://law-ai.org/team/yonathan-a-arbel/",
+        "https://openalex.org/A5060293595"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "The Hebrew University of Jerusalem"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harvard University"
+        }
+      ],
+      "knowsAbout": [
+        "Contract law",
+        "Consumer law",
+        "Artificial intelligence and law",
+        "AI governance",
+        "Empirical legal studies"
       ]
     },
     {
@@ -24,13 +57,139 @@
       "author": [
         {
           "@type": "Person",
+          "name": "Cullen O'Keefe"
+        },
+        {
+          "@type": "Person",
+          "name": "Christoph Winter"
+        },
+        {
+          "@type": "Person",
+          "name": "Matthijs M. Maas"
+        },
+        {
+          "@type": "Person",
+          "name": "Janna Tay"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.wikidata.org/wiki/Q140679377",
           "name": "Yonathan A. Arbel"
         },
         {
           "@type": "Person",
-          "name": "multiple authors"
+          "name": "Katie Atkinson"
+        },
+        {
+          "@type": "Person",
+          "name": "Sebastian Benthall"
+        },
+        {
+          "@type": "Person",
+          "name": "Jack Boeglin"
+        },
+        {
+          "@type": "Person",
+          "name": "Claire Boine"
+        },
+        {
+          "@type": "Person",
+          "name": "Thomas Burri"
+        },
+        {
+          "@type": "Person",
+          "name": "Nicholas Caputo"
+        },
+        {
+          "@type": "Person",
+          "name": "Karni Chagal-Feferkorn"
+        },
+        {
+          "@type": "Person",
+          "name": "Alan Chan"
+        },
+        {
+          "@type": "Person",
+          "name": "Inyoung Cheong"
+        },
+        {
+          "@type": "Person",
+          "name": "Mihailis Diamantis"
+        },
+        {
+          "@type": "Person",
+          "name": "Talita Dias"
+        },
+        {
+          "@type": "Person",
+          "name": "Michael Dorff"
+        },
+        {
+          "@type": "Person",
+          "name": "Kevin Frazier"
+        },
+        {
+          "@type": "Person",
+          "name": "Neel Guha"
+        },
+        {
+          "@type": "Person",
+          "name": "Julius Hattingh"
+        },
+        {
+          "@type": "Person",
+          "name": "Maarten Herbosch"
+        },
+        {
+          "@type": "Person",
+          "name": "Apostolos Latsonas"
+        },
+        {
+          "@type": "Person",
+          "name": "Dan Linna"
+        },
+        {
+          "@type": "Person",
+          "name": "Anat Lior"
+        },
+        {
+          "@type": "Person",
+          "name": "Jakob Merane"
+        },
+        {
+          "@type": "Person",
+          "name": "Sunayana Rane"
+        },
+        {
+          "@type": "Person",
+          "name": "Peter N. Salib"
+        },
+        {
+          "@type": "Person",
+          "name": "Holli Sargeant"
+        },
+        {
+          "@type": "Person",
+          "name": "Daniel Schwarcz"
+        },
+        {
+          "@type": "Person",
+          "name": "Niloufer Selvadurai"
+        },
+        {
+          "@type": "Person",
+          "name": "Henry A. Thompson"
+        },
+        {
+          "@type": "Person",
+          "name": "Paul Weitzel"
+        },
+        {
+          "@type": "Person",
+          "name": "Spencer Williams"
         }
       ],
+      "creativeWorkStatus": "published",
       "datePublished": "2026",
       "description": "A report from the inaugural Workshop on Law-Following AI synthesizing research themes on AI agents designed to refuse illegal orders or illegal means, including liability, automated legal reasoning and evaluation, automated compliance, AI-agent standards of care, fiduciary framings, AI mental states, legal status, and international humanitarian law.",
       "keywords": [
@@ -38,40 +197,27 @@
         "regulation"
       ],
       "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license": "https://rightsstatements.org/page/InC/1.0/",
       "url": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/",
       "sameAs": [
+        "https://law-ai.org/proceedings-of-the-2025-workshop-on-law-following-ai/",
         "https://www.lawfaremedia.org/article/proceedings-of-the-2025-workshop-on-law-following-ai",
         "https://s3.documentcloud.org/documents/28104532/proceedings-of-the-2025-workshop-on-law-following-ai-1.pdf"
       ],
-      "isPartOf": {
-        "@id": "https://works.battleoftheforms.com/#dataset"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://works.battleoftheforms.com/#dataset"
+        },
+        {
+          "@type": "Periodical",
+          "name": "Lawfare"
+        }
+      ],
       "encoding": [
         {
           "@type": "MediaObject",
           "encodingFormat": "text/markdown",
           "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/index.md"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext_clean.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext_raw.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "application/pdf",
-          "contentUrl": "https://s3.documentcloud.org/documents/28104532/proceedings-of-the-2025-workshop-on-law-following-ai-1.pdf"
         },
         {
           "@type": "MediaObject",
@@ -85,13 +231,38 @@
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/claims.jsonl"
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext_clean.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext.md"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext_raw.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "application/pdf",
+          "contentUrl": "https://s3.documentcloud.org/documents/28104532/proceedings-of-the-2025-workshop-on-law-following-ai-1.pdf"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/qa.jsonl"
+          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/propositions.jsonl"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/law-following-ai-proceedings/propositions.md"
         }
       ],
       "citation": "Cullen O'Keefe et al., Proceedings of the 2025 Workshop on Law-Following AI, Lawfare Research Report 26-8 (2026)."

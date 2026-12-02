@@ -26,16 +26,44 @@
   "sameAs": [
     "https://www.lawfaremedia.org/article/open-questions-in-law-and-ai-safety-an-emerging-research-agenda"
   ],
+  "datePublished": "2024",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan A. Arbel"
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     },
     {
       "@type": "Person",
-      "name": "multiple authors"
+      "name": "Ryan Copus"
+    },
+    {
+      "@type": "Person",
+      "name": "Kevin Frazier"
+    },
+    {
+      "@type": "Person",
+      "name": "Noam Kolt"
+    },
+    {
+      "@type": "Person",
+      "name": "Alan Z. Rozenshtein"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter N. Salib"
+    },
+    {
+      "@type": "Person",
+      "name": "Chinmayi Sharma"
+    },
+    {
+      "@type": "Person",
+      "name": "Matthew Tokson"
     }
   ],
+  "citation": "Yonathan A. Arbel et al., Open Questions in Law and AI Safety: An Emerging Research Agenda, Lawfare (2024).",
+  "creativeWorkStatus": "published",
   "abstract": "Mapping the open questions at the intersection of law and AI safety, from governance design to institutional responses to advanced AI systems.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "PAYDAY 6/2/2020 6:22 PM",
+  "name": "Payday",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3547007"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3547007/",
+  "url": "https://works.battleoftheforms.com/papers/payday/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,8 +29,19 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3547007"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3547007",
+    "https://journals.library.wustl.edu/lawreview/article/id/4444/"
   ],
+  "datePublished": "2020",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    }
+  ],
+  "citation": "Yonathan A. Arbel, Payday, 98 Wash. U. L. Rev. 1 (2020).",
+  "creativeWorkStatus": "published",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "encoding": [
     {

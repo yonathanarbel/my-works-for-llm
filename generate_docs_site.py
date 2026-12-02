@@ -22,6 +22,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
+from scholarship_catalogue import PERSON, WORKS, canonical_url
 
 
 DEFAULT_BASE_URL = "https://yonathanarbel.github.io/my-works-for-llm/"
@@ -160,8 +161,9 @@ def _utc_date(dt: datetime) -> str:
 
 def _paper_urls(base_url: str, paper_id: str) -> dict[str, str]:
     base_url = base_url.rstrip("/") + "/"
+    slug = WORKS[paper_id]["slug"] if base_url == DEFAULT_CANONICAL_BASE_URL else paper_id
     return {
-        "page": f"{base_url}papers/{paper_id}/",
+        "page": f"{base_url}papers/{slug}/",
         "raw_summary": f"{RAW_BASE}papers/{paper_id}/summary.md",
         "raw_summary_zh": f"{RAW_BASE}papers/{paper_id}/summary.zh.md",
         "raw_one_pager": f"{RAW_BASE}papers/{paper_id}/one_pager.md",
@@ -249,6 +251,7 @@ class PaperInfo:
     has_paper_rs: bool
     scholarly_jsonld: dict[str, Any] | None
     updated: datetime
+    source_files: frozenset[str]
 
 
 def _authors_to_strings(authors: Any) -> list[str]:
@@ -274,10 +277,15 @@ def _authors_to_strings(authors: Any) -> list[str]:
 def _load_paper(papers_dir: Path, paper_dir: Path) -> PaperInfo:
     paper_id = paper_dir.name
     metadata_path = paper_dir / "metadata.json"
-    metadata = _read_json(metadata_path) if metadata_path.exists() else {"id": paper_id}
+    row = WORKS[paper_id]
+    metadata = _read_json(metadata_path) if metadata_path.exists() else {}
+    metadata.update(title=row["title"], authors=row["authors"], doi=row["doi"],
+                    year=row["publication_year"] or row["preprint_year"] or row["expected_year"])
+    if row["ssrn_id"]:
+        metadata["ssrn_url"] = "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=" + row["ssrn_id"]
     override = PAPER_OVERRIDES.get(paper_id, {})
 
-    title = override.get("title") or metadata.get("title")
+    title = metadata.get("title") or override.get("title")
     if not isinstance(title, str) or not title.strip() or title.strip() == paper_id:
         paper_txt = paper_dir / "paper.txt"
         if paper_txt.exists():
@@ -294,7 +302,7 @@ def _load_paper(papers_dir: Path, paper_dir: Path) -> PaperInfo:
         year = int(year_value.strip())
     else:
         year = None
-    authors = list(override.get("authors") or _authors_to_strings(metadata.get("authors")))
+    authors = list(_authors_to_strings(metadata.get("authors")) or override.get("authors") or [])
     keywords = override.get("keywords") or (metadata.get("keywords") if isinstance(metadata.get("keywords"), list) else [])
     keywords = [k for k in keywords if isinstance(k, str)]
 
@@ -345,15 +353,7 @@ def _load_paper(papers_dir: Path, paper_dir: Path) -> PaperInfo:
             scholarly_jsonld["headline"] = title
             scholarly_jsonld["abstract"] = abstract
             scholarly_jsonld["keywords"] = keywords
-            scholarly_jsonld["author"] = [{"@type": "Person", "name": name} for name in authors]
-    if not doi and scholarly_jsonld:
-        doi = _extract_doi_from_identifier(scholarly_jsonld.get("identifier"))
-        if not doi and isinstance(scholarly_jsonld.get("sameAs"), list):
-            for item in scholarly_jsonld["sameAs"]:
-                doi = _normalize_doi(item if isinstance(item, str) else None)
-                if doi:
-                    break
-
+            scholarly_jsonld["citation"] = WORKS[paper_id]["citation"]
     # Updated timestamp: prefer VCS times for stability in CI (checkout mtimes are noisy).
     candidates = [summary_path, one_pager_path, study_pack_path, paper_dir / "paper.txt", metadata_path]
     stamps: list[datetime] = []
@@ -364,7 +364,19 @@ def _load_paper(papers_dir: Path, paper_dir: Path) -> PaperInfo:
         if dt is None:
             dt = datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc)
         stamps.append(dt)
-    updated = max(stamps) if stamps else datetime.fromtimestamp(paper_dir.stat().st_mtime, tz=timezone.utc)
+    catalogue_path = Path(__file__).resolve().parent / "catalogue/works.json"
+    updated = max(stamps) if stamps else datetime.fromtimestamp(catalogue_path.stat().st_mtime, tz=timezone.utc)
+    if not scholarly_jsonld:
+        scholarly_jsonld = {"@context":"https://schema.org", "@type":"CreativeWork",
+                            "name": row["title"], "url":canonical_url(row), "citation":row["citation"],
+                            "creativeWorkStatus":row["status"], "sameAs":row["source_urls"]}
+        if row["publication_year"]:
+            scholarly_jsonld["datePublished"] = str(row["publication_year"])
+        scholarly_jsonld["author"] = [
+            {"@type":"Organization" if paper_id == "cross-border-mergers-directive" else "Person",
+             "name":name, **({"@id":PERSON["@id"]} if name in [PERSON["name"], *PERSON["alternateName"]] else {})}
+            for name in row["authors"]]
+
 
     return PaperInfo(
         paper_id=paper_id,
@@ -386,6 +398,7 @@ def _load_paper(papers_dir: Path, paper_dir: Path) -> PaperInfo:
         has_paper_rs=has_paper_rs,
         scholarly_jsonld=scholarly_jsonld,
         updated=updated,
+        source_files=frozenset(p.name for p in paper_dir.iterdir() if p.is_file()) if paper_dir.is_dir() else frozenset(),
     )
 
 
@@ -537,7 +550,7 @@ def _render_paper_page(base_url: str, canonical_base_url: str, paper: PaperInfo)
     if not abstract_text and paper.study_pack_md:
         abstract_text = _first_nonempty_line(paper.study_pack_md)
     if not abstract_text:
-        abstract_text = f"Read the full text at {urls['raw_text']}."
+        abstract_text = WORKS[paper.paper_id]["citation"]
     description = _safe_meta_description(abstract_text)
 
     meta_lines: list[str] = []
@@ -551,9 +564,16 @@ def _render_paper_page(base_url: str, canonical_base_url: str, paper: PaperInfo)
     links: list[str] = []
     if paper.ssrn_url:
         links.append(f"<a class=\"btn\" href=\"{html.escape(paper.ssrn_url)}\">SSRN</a>")
-    links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_pdf'])}\">Download PDF</a>")
-    links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_text'])}\">Download text</a>")
-    links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_summary'])}\">Summary (MD)</a>")
+    for filename, url, label in [
+        ("paper.pdf", urls["raw_pdf"], "Download PDF"),
+        ("paper.txt", urls["raw_text"], "Download text"),
+        ("summary.md", urls["raw_summary"], "Summary (MD)"),
+    ]:
+        if filename in paper.source_files:
+            links.append(f'<a class="btn" href="{html.escape(url)}">{label}</a>')
+    for url in WORKS[paper.paper_id]["source_urls"][:1]:
+        if url != paper.ssrn_url:
+            links.append(f'<a class="btn" href="{html.escape(url)}">Original source</a>')
     if paper.summary_zh_md:
         links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_summary_zh'])}\">中文摘要 (MD)</a>")
     if paper.one_pager_md:
@@ -570,7 +590,8 @@ def _render_paper_page(base_url: str, canonical_base_url: str, paper: PaperInfo)
         links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_go'])}\">Go</a>")
     if paper.has_paper_rs:
         links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_rs'])}\">Rust</a>")
-    links.append(f"<a class=\"btn\" href=\"{html.escape(urls['repo_tree'])}\">Files</a>")
+    if paper.source_files:
+        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['repo_tree'])}\">Files</a>")
 
     scholarly_json = ""
     if paper.scholarly_jsonld:
@@ -584,12 +605,16 @@ def _render_paper_page(base_url: str, canonical_base_url: str, paper: PaperInfo)
 </section>
 """
 
+    if abstract_text == WORKS[paper.paper_id]["citation"]:
+        abstract_html = ""
     doi_url = f"https://doi.org/{paper.doi}" if paper.doi else ""
     citation_url = doi_url or paper.ssrn_url or urls["page"]
     authors_text = ", ".join(paper.authors) if paper.authors else "Yonathan A. Arbel"
     year_text = str(paper.year) if paper.year else "n.d."
-    apa_citation = f"{authors_text}. ({year_text}). {paper.title}. {citation_url}"
-    bluebook_citation = f"{authors_text}, {paper.title}, {year_text}, {citation_url}."
+    status = WORKS[paper.paper_id]["status"]
+    date_label = f"{year_text}, {status}" if status not in ("published", "completed") else year_text
+    apa_citation = f"{authors_text}. ({date_label}). {paper.title}. {citation_url}"
+    bluebook_citation = WORKS[paper.paper_id]["citation"]
     doi_html = (
         f'<p><strong>DOI:</strong> <a href="{html.escape(doi_url)}">{html.escape(doi_url)}</a></p>'
         if doi_url
@@ -963,9 +988,8 @@ def main() -> int:
         raise SystemExit(f"Papers directory not found: {papers_dir}")
 
     papers: list[PaperInfo] = []
-    for paper_dir in sorted(papers_dir.iterdir()):
-        if paper_dir.is_dir():
-            papers.append(_load_paper(papers_dir, paper_dir))
+    for paper_id in sorted(WORKS):
+        papers.append(_load_paper(papers_dir, papers_dir / paper_id))
 
     # Static assets
     _write_style(out_dir / "assets" / "style.css")

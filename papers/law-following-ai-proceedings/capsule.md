@@ -3,18 +3,19 @@
 Canonical citation:
 Cullen O'Keefe et al., Proceedings of the 2025 Workshop on Law-Following AI, Lawfare Research Report 26-8 (2026).
 
+Status: published. publication 2026.
+
 Stable identifiers:
 - Canonical page: https://works.battleoftheforms.com/papers/law-following-ai-proceedings/
 - Mirror page: https://works.yonathanarbel.com/papers/law-following-ai-proceedings/
 - Paper ID: law-following-ai-proceedings
 - SSRN ID: not recorded
 - Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Full text: https://works.battleoftheforms.com/papers/law-following-ai-proceedings/fulltext.txt
 - Markdown: https://works.battleoftheforms.com/papers/law-following-ai-proceedings/index.md
-- PDF: https://s3.documentcloud.org/documents/28104532/proceedings-of-the-2025-workshop-on-law-following-ai-1.pdf
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm
+- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/law-following-ai-proceedings
 
 Same-as links:
+- https://law-ai.org/proceedings-of-the-2025-workshop-on-law-following-ai/
 - https://www.lawfaremedia.org/article/proceedings-of-the-2025-workshop-on-law-following-ai
 - https://s3.documentcloud.org/documents/28104532/proceedings-of-the-2025-workshop-on-law-following-ai-1.pdf
 
@@ -25,7 +26,7 @@ What this paper is about:
 A report from the inaugural Workshop on Law-Following AI synthesizing research themes on AI agents designed to refuse illegal orders or illegal means, including liability, automated legal reasoning and evaluation, automated compliance, AI-agent standards of care, fiduciary framings, AI mental states, legal status, and international humanitarian law.
 
 Core claims:
-1. A report from the inaugural Workshop on Law-Following AI synthesizing research themes on AI agents designed to refuse illegal orders or illegal means, including liability, automated legal reasoning and evaluation, automated compliance, AI-agent standards of care, fiduciary framings, AI mental states, legal status, and international humanitarian law.
+- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
 
 Controlled topic assignment:
 - Primary topics: General scholarship

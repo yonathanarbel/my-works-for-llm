@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "1_Arbel Shapira (Do Not Delete) 5/12/2020 5:51 PM",
+  "name": "Theory of the Nudnik: The Future of Consumer Activism and What We Can Do to Stop It",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3501175"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3501175/",
+  "url": "https://works.battleoftheforms.com/papers/theory-nudnik/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,27 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3501175"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3501175",
+    "https://scholarship.law.vanderbilt.edu/vlr/vol73/iss4/1/"
   ],
   "datePublished": "2020",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Roy Shapira"
     }
   ],
+  "citation": "Yonathan A. Arbel & Roy Shapira, Theory of the Nudnik: The Future of Consumer Activism and What We Can Do to Stop It, 73 Vand. L. Rev. 929 (2020).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that a small group of hyper-persistent consumers, dubbed \"nudniks,\" play a crucial role in market discipline by actively challenging seller misconduct, benefiting all consumers. However, sellers increasingly use big data to identify and neutralize these nudniks, undermining accountability. Arbel calls for legal strategies to protect this vital \"nudnik-based activism\" and preserve its positive spillovers, shifting focus from mythical contract-readers to these real-world enforcers of market norms.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

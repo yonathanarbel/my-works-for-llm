@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "4 ARBELMUNGAN 453-497 (DO NOT DELETE) 12/4/2019 7:18 PM",
+  "name": "The Case Against Expanding Defamation Law",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3311527"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3311527/",
+  "url": "https://works.battleoftheforms.com/papers/case-against-defamation/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,27 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3311527"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3311527",
+    "https://scholarship.law.tamu.edu/facscholar/1852/"
   ],
   "datePublished": "2019",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Murat C. Mungan"
     }
   ],
+  "citation": "Yonathan A. Arbel & Murat Mungan, The Case Against Expanding Defamation Law, 71 Ala. L. Rev. 453 (2019).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that expanding defamation law is misguided. He contends that such expansions overlook crucial \"audience effects,\" where stricter laws can paradoxically harm reputations by making any remaining false statements appear more credible. This increased believability means attempts to fight \"fake news\" by strengthening defamation law could backfire. Arbel challenges the fundamental assumption that defamation law inherently protects reputation, suggesting it can even undermine it by altering how audiences perceive information and increasing their susceptibility to believable falsehoods.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

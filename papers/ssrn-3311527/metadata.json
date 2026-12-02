@@ -1,12 +1,16 @@
 {
-  "title": "ssrn-3311527",
+  "title": "The Case Against Expanding Defamation Law",
   "slug": "ssrn-3311527",
   "year": 2019,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
+    },
+    {
+      "given": "Murat C.",
+      "family": "Mungan"
     }
   ],
   "author_zh": "约纳坦·阿贝尔，美国阿拉巴马大学法学院教授",
@@ -22,5 +26,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2019,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "case-against-defamation",
+  "citation": "Yonathan A. Arbel & Murat Mungan, The Case Against Expanding Defamation Law, 71 Ala. L. Rev. 453 (2019).",
+  "ssrn_id": "3311527",
+  "same_as": [
+    "https://scholarship.law.tamu.edu/facscholar/1852/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3311527"
+  ]
 }

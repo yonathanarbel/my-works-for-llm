@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "NANO CONTRACTS 11/14/2023 2:12 AM",
+  "name": "On the Scales of Private Law: Nano Contracts",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "4631897"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4631897/",
+  "url": "https://works.battleoftheforms.com/papers/nano-contracts/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,23 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4631897"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4631897",
+    "https://jolt.law.harvard.edu/assets/articlePDFs/v37/4-Arbel-On-the-Scales-of-Private-Law.pdf"
   ],
   "datePublished": "2023",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, On the Scales of Private Law: Nano Contracts, 37 Harv. J.L. & Tech. 151 (2023).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that new technologies are enabling \"nano contracts\"—extremely small-scale agreements governing ephemeral, minuscule-value interactions previously outside formal law. While nano contracts can unlock new opportunities and efficiencies, they also carry significant risks, challenge effective regulation, could collapse private law boundaries, and reveal scale's neglected role in private law.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

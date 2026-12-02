@@ -14,7 +14,7 @@
       "value": "6288138"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-6288138/",
+  "url": "https://works.battleoftheforms.com/papers/ai-existential-risk/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,20 +29,21 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288138",
-    "https://ssrn.com/abstract=6288138",
-    "http://dx.doi.org/10.2139/ssrn.6288138"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288138"
   ],
   "author": [
     {
       "@type": "Person",
-      "name": "Matthew J. Tokson"
+      "name": "Matthew Tokson"
     },
     {
       "@type": "Person",
-      "name": "Yonathan A. Arbel"
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Matthew Tokson & Yonathan A. Arbel, Artificial Intelligence and Existential Risk, 59 Conn. L. Rev. (forthcoming 2027).",
+  "creativeWorkStatus": "forthcoming",
   "abstract": "Artificial Intelligence and Existential Risk brings existential AI risk into mainstream legal scholarship. It classifies existential AI risks into human-directed risks, accident risks, and loss-of-control risks, argues that legal institutions should make these risks legible under uncertainty, critiques the AI arms-race metaphor, and proposes adaptive regulation that preserves policy optionality while responding to non-trivial catastrophic risk.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

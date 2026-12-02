@@ -14,7 +14,7 @@
       "value": "4526219"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4526219/",
+  "url": "https://works.battleoftheforms.com/papers/generative-interpretation/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -30,9 +30,11 @@
   },
   "sameAs": [
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4526219",
+    "https://nyulawreview.org/issues/volume-99-number-2/generative-interpretation/",
+    "https://arxiv.org/abs/2308.06907",
     "https://www.wikidata.org/wiki/Q140679397"
   ],
-  "datePublished": "2023",
+  "datePublished": "2024",
   "author": [
     {
       "@type": "Person",
@@ -40,7 +42,8 @@
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     },
     {
       "@type": "Person",
@@ -51,6 +54,8 @@
       }
     }
   ],
+  "citation": "Yonathan A. Arbel & David A. Hoffman, Generative Interpretation, 99 N.Y.U. L. Rev. 451 (2024).",
+  "creativeWorkStatus": "published",
   "abstract": "Generative interpretation is the use of large language models to estimate contractual meaning, ordinary meaning, ambiguity, and gaps. The article develops the method through worked examples and examines its risks and institutional implications; it does not test judicial accuracy at scale or claim that models should replace judges.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

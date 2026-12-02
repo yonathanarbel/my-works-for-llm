@@ -1,7 +1,7 @@
 {
   "title": "How to Count AIs: Individuation and Liability for AI Agents",
   "slug": "ssrn-6273198",
-  "ssrn_id": 6273198,
+  "ssrn_id": "6273198",
   "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6273198",
   "year": 2026,
   "authors": [
@@ -31,5 +31,17 @@
     "agency law",
     "artificial intelligence governance"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2026,
+  "expected_year": null,
+  "preprint_year": 2026,
+  "publication_status": "published",
+  "canonical_slug": "how-to-count-ais",
+  "citation": "Yonathan Arbel, Simon Goldstein & Peter N. Salib, How to Count AIs: Individuation and Liability for AI Agents, 67 B.C. L. Rev. 2577 (2026).",
+  "doi": "10.70167/WAIG1033",
+  "same_as": [
+    "https://reference-global.com/article/10.70167/WAIG1033",
+    "https://arxiv.org/abs/2603.10028",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6273198"
+  ]
 }

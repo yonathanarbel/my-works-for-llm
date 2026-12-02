@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "Book Review: Civil Justice",
+  "name": "Book Review: Civil Justice Reconsidered: Toward a Less Costly, More Accessible Litigation System",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3272595"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3272595/",
+  "url": "https://works.battleoftheforms.com/papers/reconsidering-civil-justice/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -35,13 +35,16 @@
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Book Review: Civil Justice Reconsidered: Toward a Less Costly, More Accessible Litigation System, 37 Civil Justice Quarterly 509 (2018).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that while Professor Croley's *Civil Justice Reconsidered* aptly describes the civil justice crisis of cost and inaccessibility, its diagnosis of under-participation by meritorious plaintiffs is not empirically proven and its reliance on win rates is misleading. Arbel contends Croley's proposed reforms, like increasing case volume, would overwhelm the system, especially concerning the neglected crisis in debt collection. He also critiques Croley's tort reform ideas and civil \"Gideon\" proposal, suggesting alternative approaches like \"Adminization\" for more effective, scalable solutions to systemic abuses.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

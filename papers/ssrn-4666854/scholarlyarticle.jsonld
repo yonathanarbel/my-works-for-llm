@@ -14,7 +14,7 @@
       "value": "4666854"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4666854/",
+  "url": "https://works.battleoftheforms.com/papers/systemic-regulation-ai/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -30,19 +30,31 @@
   },
   "sameAs": [
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4666854",
+    "https://arizonastatelawjournal.org/2024/08/22/systemic-regulation-of-artificial-intelligence/",
     "https://www.wikidata.org/wiki/Q140679404"
   ],
   "datePublished": "2024",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Matthew Tokson"
+    },
+    {
+      "@type": "Person",
+      "name": "Albert Lin"
     }
   ],
+  "citation": "Yonathan A. Arbel, Matthew Tokson & Albert Lin, Systemic Regulation of Artificial Intelligence, 56 Ariz. St. L.J. 545 (2024).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that AI presents comprehensive, society-wide risks, from current harms like bias to potential existential threats, primarily due to the critical AI alignment problem. He advocates for systemic, precautionary regulation targeting AI as a technology, not just its applications. This approach is necessary due to AI's unique characteristics, its potential for rapid, unexpected advancements, and the inadequacy of existing legal frameworks. Arbel explores domestic, litigation-based, and international governance strategies to manage these profound challenges and ensure AI develops safely and beneficially.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

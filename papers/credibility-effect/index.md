@@ -1,7 +1,9 @@
 # The Credibility Effect: Defamation Law and Audiences
 
 Canonical citation:
-Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, Journal of Legal Studies (2023).
+Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, 52 J. Legal Stud. 417 (2023).
+
+Status: published. publication 2023.
 
 Stable identifiers:
 - Canonical page: https://works.battleoftheforms.com/papers/credibility-effect/
@@ -9,10 +11,8 @@ Stable identifiers:
 - Paper ID: credibility-effect
 - SSRN ID: not recorded
 - Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Full text: https://works.battleoftheforms.com/papers/credibility-effect/fulltext.txt
 - Markdown: https://works.battleoftheforms.com/papers/credibility-effect/index.md
-- PDF: https://works.battleoftheforms.com/papers/credibility-effect/paper.pdf
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm
+- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/credibility-effect
 
 Same-as links:
 - https://chicagounbound.uchicago.edu/jls/vol52/iss2/5/
@@ -24,7 +24,7 @@ What this paper is about:
 Analyzing how audience perception and credibility interact with defamation law's doctrinal framework.
 
 Core claims:
-1. Analyzing how audience perception and credibility interact with defamation law's doctrinal framework.
+- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
 
 Controlled topic assignment:
 - Primary topics: General scholarship
@@ -58,15 +58,11 @@ Search aliases:
 
 ## Files
 
-- Full text, clean: https://works.battleoftheforms.com/papers/credibility-effect/fulltext_clean.txt
-- Full text, raw: https://works.battleoftheforms.com/papers/credibility-effect/fulltext_raw.txt
-- Full text, compatibility alias: https://works.battleoftheforms.com/papers/credibility-effect/fulltext.txt
-- PDF: https://works.battleoftheforms.com/papers/credibility-effect/paper.pdf
+- Markdown index: https://works.battleoftheforms.com/papers/credibility-effect/index.md
 - Metadata: https://works.battleoftheforms.com/papers/credibility-effect/metadata.json
 - JSON-LD: https://works.battleoftheforms.com/papers/credibility-effect/schema.jsonld
-- Claims JSONL: https://works.battleoftheforms.com/papers/credibility-effect/claims.jsonl
-- Q&A JSONL: https://works.battleoftheforms.com/papers/credibility-effect/qa.jsonl
+- Evidence-linked propositions: https://works.battleoftheforms.com/papers/credibility-effect/propositions.md
+- Propositions JSONL: https://works.battleoftheforms.com/papers/credibility-effect/propositions.jsonl
+- Publication/source: https://chicagounbound.uchicago.edu/jls/vol52/iss2/5/
 
 ## Source Summary
-
-Analyzing how audience perception and credibility interact with defamation law's doctrinal framework.

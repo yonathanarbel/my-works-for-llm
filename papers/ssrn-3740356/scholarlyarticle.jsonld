@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "\\\\jciprod01\\productn\\G\\GWN\\90-1\\GWN102.txt unknown Seq: 1 17-FEB-22 12:20",
+  "name": "Contracts in the Age of Smart Readers",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3740356"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3740356/",
+  "url": "https://works.battleoftheforms.com/papers/contracts-smart-readers/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,17 +29,19 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3740356"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3740356",
+    "https://www.gwlr.org/contracts-in-the-age-of-smart-readers/"
   ],
   "datePublished": "2022",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     },
     {
       "@type": "Person",
@@ -50,6 +52,8 @@
       }
     }
   ],
+  "citation": "Yonathan A. Arbel & Shmuel I. Becher, Contracts in the Age of Smart Readers, 90 Geo. Wash. L. Rev. 83 (2022).",
+  "creativeWorkStatus": "published",
   "abstract": "What does it mean to have machines that can read, explain, and evaluate contracts? Recent advances in machine learning have led to a fundamental breakthrough in machine language models, portending a profound shift in the ability of machines to process text. Such a shift has far-reaching consequences for diverse areas of law, which are predicated on, and justified by, the exis- tence of information barriers. Our object here is to provide a general frame- work for evaluating the legal and policy implications of employing language models as “smart readers”—tools that read, analyze, and assess contracts, dis- closures, and privacy policies. Synthesizing state-of-the-art developments, we identify four core capabili- ties of smart readers. Based on real-world examples produced by new ma- chine-learning models, we demonstrate that smart readers can: simplify complex legal language; personalize the contractual presentation to the user’s specific sociocultural identity; interpret the meaning of contractual terms; and benchmark and rank contracts based on their quality. Nevertheless, the implications of smart readers are more complex than initially meets the eye. Although smart readers can overcome traditional infor-",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

@@ -1,114 +1,47 @@
 ---
 language:
 - en
-- zh
 license: other
 size_categories:
-- n<1K
+- 1K<n<10K
 task_categories:
 - question-answering
-- text-generation
 configs:
-- config_name: default
-  data_files: arbel-corpus.jsonl
+- config_name: papers
   default: true
+  data_files:
+  - split: train
+    path: data/papers.parquet
+- config_name: propositions
+  data_files:
+  - split: train
+    path: data/propositions.parquet
 tags:
 - legal
-- law
 - contracts
 - empirical-legal-studies
-- artificial-intelligence
-- llm
-- text
-- datasets
-pretty_name: my-works-for-llm
+pretty_name: Yonathan Arbel Scholarship
 ---
 
-# my-works-for-llm
+# Yonathan Arbel Scholarship
 
-Machine-readable corpus of Professor Yonathan Arbel's scholarship for retrieval,
-question answering, evaluation, and LLM research.
+The papers table records works by Yonathan Arbel and his coauthors, as well as reports listing him in a contributor role. The propositions table points to specific passages and reports the review status of each annotation. The [scholarship corpus](https://works.battleoftheforms.com/) hosts the paper pages and citation downloads.
 
-Canonical site: https://works.battleoftheforms.com/
-
-DOI: https://doi.org/10.5281/zenodo.18781457
-
-Source: https://github.com/yonathanarbel/my-works-for-llm
-
-## Load the dataset
+## Use
 
 ```python
 from datasets import load_dataset
 
-dataset = load_dataset("yonathanarbel/my-works-for-llm", split="train")
-print(dataset.column_names)
-print(dataset[0]["text"][:500])
+papers = load_dataset("yonathanarbel/my-works-for-llm", "papers", split="train")
+claims = load_dataset("yonathanarbel/my-works-for-llm", "propositions", split="train")
 ```
 
-For streaming:
+Join the tables on `paper_id`. Each paper record has an ordered byline, citation, status, source links, and separate years for publication, preprint, and expected publication. A null year means the corresponding date is unknown or inapplicable. The `version_of` field connects a separately catalogued earlier manuscript to its published work. The [scope register](https://github.com/yonathanarbel/my-works-for-llm/blob/main/catalogue/scope.json) documents exclusions.
 
-```python
-dataset = load_dataset(
-    "yonathanarbel/my-works-for-llm",
-    split="train",
-    streaming=True,
-)
-```
+Each proposition records its claim, page or section, the version consulted, the current work citation, and whether a human reviewed it. Changing the citation for the published work does not change the manuscript on which a page reference was based. Read the cited passage before using a claim. The split named `train` is a distribution convention. There is no held-out benchmark split.
 
-## What’s inside
+## Rights and citation
 
-Each record contains:
-- `paper_id` (e.g., `ssrn-5377475`)
-- `content_type` (`summary`, `one_pager`, `study_pack`, or `paper`)
-- `language` (`en`, `zh`, or `und`)
-- `source_path` (path in the GitHub repo)
-- `metadata` (JSON metadata)
-- `text` (the actual content)
+Original bibliographic metadata is licensed CC BY 4.0. The repository licenses explicitly human-reviewed claim records on the same terms. Machine-drafted annotations carry their recorded review status and rights notice. Article text, quotations and PDFs remain subject to their source-specific terms. The two tables contain no manuscript full text or PDF payloads. [Repository license](https://github.com/yonathanarbel/my-works-for-llm/blob/main/LICENSE)
 
-The single `train` split contains multiple representations of a paper. Use
-`paper_id`, `content_type`, and `language` to group or filter records. The
-`summary`, `one_pager`, and `study_pack` records are derived aids; use the
-`paper` record when full source text is required.
-
-## Intended uses and limitations
-
-- Retrieval and citation experiments over legal scholarship.
-- Question-answering and summarization prototypes.
-- Corpus indexing and data-pipeline demonstrations.
-
-The corpus is small and author-specific, so it is not representative of legal
-scholarship as a whole. Verify quotations and legal propositions against the
-paper text and cited publication. Article text and PDFs retain source- or
-publisher-specific rights; the corpus metadata license does not grant
-permission to reuse those works.
-
-## How to build the dataset files
-
-From the GitHub repo:
-
-```bash
-python export_llm_dataset.py --out-jsonl dist/arbel-corpus.jsonl
-```
-
-## License
-
-Corpus-authored metadata is CC BY 4.0. Article text and PDFs retain their
-source- or publisher-specific rights. See the repository `LICENSE` and the
-per-paper rights statements.
-
-## Citation
-
-See `CITATION.cff` in the GitHub repo, or cite the Zenodo record directly:
-
-```bibtex
-@misc{https://doi.org/10.5281/zenodo.18781457,
-  doi = {10.5281/ZENODO.18781457},
-  url = {https://zenodo.org/doi/10.5281/zenodo.18781457},
-  author = {Arbel, Yonathan A.},
-  keywords = {contracts, artificial intelligence, legal scholarship, empirical legal studies, consumer protection},
-  title = {my-works-for-llm: Machine-readable corpus of Yonathan Arbel's scholarship},
-  publisher = {Zenodo},
-  year = {2026},
-  copyright = {Mixed rights; see per-file rights statements}
-}
-```
+Cite an individual work using its `citation` field. The [corpus DOI](https://doi.org/10.5281/zenodo.18781457) identifies the collection. To rebuild both JSON Lines and Parquet from the source repository, install `pyarrow` and run `python export_scholarship_tables.py`.

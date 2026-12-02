@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-3272595",
+  "title": "Book Review: Civil Justice Reconsidered: Toward a Less Costly, More Accessible Litigation System",
   "slug": "ssrn-3272595",
   "year": 2018,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -22,5 +22,15 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2018,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "reconsidering-civil-justice",
+  "citation": "Yonathan A. Arbel, Book Review: Civil Justice Reconsidered: Toward a Less Costly, More Accessible Litigation System, 37 Civil Justice Quarterly 509 (2018).",
+  "ssrn_id": "3272595",
+  "same_as": [
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3272595"
+  ]
 }

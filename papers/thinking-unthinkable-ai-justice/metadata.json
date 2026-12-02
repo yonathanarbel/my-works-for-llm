@@ -2,7 +2,10 @@
   "paper_id": "thinking-unthinkable-ai-justice",
   "title": "Thinking the Unthinkable: AI in the Service of Justice",
   "authors": [
-    "Yonathan A. Arbel"
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    }
   ],
   "year": 2024,
   "venue": "Capstone Lawyer",
@@ -87,5 +90,10 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Consult the authoritative University of Alabama online source before treating the excerpt as a complete statement of the essay's position."
     }
-  ]
+  ],
+  "publication_year": 2024,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "thinking-unthinkable-ai-justice"
 }

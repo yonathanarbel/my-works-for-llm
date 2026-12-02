@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "Legal Studies",
+  "name": "Defamation with Bayesian Audiences",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -12,9 +12,14 @@
       "@type": "PropertyValue",
       "propertyID": "SSRN",
       "value": "4181890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.1086/722803"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4181890/",
+  "url": "https://works.battleoftheforms.com/papers/defamation-bayesian/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,8 +34,23 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4181890"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4181890",
+    "https://scholarship.law.tamu.edu/facscholar/1992/"
   ],
+  "datePublished": "2023",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Murat C. Mungan"
+    }
+  ],
+  "citation": "Yonathan A. Arbel & Murat C. Mungan, Defamation with Bayesian Audiences, 52 J. Legal Stud. 445 (2023).",
+  "creativeWorkStatus": "published",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "encoding": [
     {

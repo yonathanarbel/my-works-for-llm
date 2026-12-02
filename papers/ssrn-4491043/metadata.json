@@ -1,12 +1,16 @@
 {
-  "title": "ssrn-4491043",
+  "title": "How Smart Are Smart Readers? LLMs and the Future of the No-Reading Problem",
   "slug": "ssrn-4491043",
-  "year": 2024,
+  "year": 2025,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
+    },
+    {
+      "given": "Shmuel (Samuel) I.",
+      "family": "Becher"
     }
   ],
   "author_zh": "约纳坦·阿贝尔，美国阿拉巴马大学法学院教授",
@@ -22,5 +26,17 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2025,
+  "expected_year": null,
+  "preprint_year": 2023,
+  "publication_status": "published",
+  "canonical_slug": "how-smart-readers",
+  "citation": "Yonathan A. Arbel & Shmuel (Samuel) I. Becher, How Smart Are Smart Readers? LLMs and the Future of the No-Reading Problem, in The Cambridge Handbook of Emerging Issues at the Intersection of Commercial Law and Technology 336 (Stacy-Ann Elvy & Nancy S. Kim eds., 2025).",
+  "doi": "10.1017/9781009279079.019",
+  "ssrn_id": "4491043",
+  "same_as": [
+    "https://www.cambridge.org/core/books/cambridge-handbook-of-emerging-issues-at-the-intersection-of-commercial-law-and-technology/how-smart-are-smart-readers-llms-and-the-future-of-the-noreading-problem/BC0FA4007B2FD994C0697060A69648E9",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4491043"
+  ]
 }

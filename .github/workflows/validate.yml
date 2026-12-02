@@ -36,6 +36,11 @@ jobs:
     - name: Validate discovery metadata
       run: |
         python validate_discovery.py
+        python scholarship_catalogue.py
+        python -m pip install "pyarrow==20.0.0" "numpy<2"
+        python export_scholarship_tables.py --out "$RUNNER_TEMP/scholarship-tables"
+        diff huggingface/data/papers.jsonl "$RUNNER_TEMP/scholarship-tables/papers.jsonl"
+        diff huggingface/data/propositions.jsonl "$RUNNER_TEMP/scholarship-tables/propositions.jsonl"
 
     - name: Validate thick descriptions
       run: |

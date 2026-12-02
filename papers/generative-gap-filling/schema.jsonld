@@ -2,18 +2,51 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://works.battleoftheforms.com/#person",
+      "@id": "https://www.wikidata.org/wiki/Q140679377",
       "name": "Yonathan A. Arbel",
+      "alternateName": [
+        "Yonathan Arbel",
+        "Yonatan Arbel"
+      ],
+      "jobTitle": "William Alfred Rose Professor of Law",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Alabama School of Law",
+        "url": "https://law.ua.edu/"
+      },
       "url": "https://yonathanarbel.com/",
       "sameAs": [
-        "https://yonathanarbel.com/",
-        "https://works.battleoftheforms.com/",
-        "https://github.com/yonathanarbel",
+        "https://www.wikidata.org/wiki/Q140679377",
         "https://orcid.org/0000-0003-0770-613X",
-        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
         "https://scholar.google.com/citations?user=8QlkRNMAAAAJ",
-        "https://www.wikidata.org/wiki/Q140679377"
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
+        "https://github.com/yonathanarbel",
+        "https://law.ua.edu/faculty_staff/yonathan-arbel/",
+        "https://law-ai.org/team/yonathan-a-arbel/",
+        "https://openalex.org/A5060293595"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "The Hebrew University of Jerusalem"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harvard University"
+        }
+      ],
+      "knowsAbout": [
+        "Contract law",
+        "Consumer law",
+        "Artificial intelligence and law",
+        "AI governance",
+        "Empirical legal studies"
       ]
     },
     {
@@ -24,6 +57,7 @@
       "author": [
         {
           "@type": "Person",
+          "@id": "https://www.wikidata.org/wiki/Q140679377",
           "name": "Yonathan A. Arbel"
         },
         {
@@ -31,7 +65,7 @@
           "name": "David A. Hoffman"
         }
       ],
-      "datePublished": "2026",
+      "creativeWorkStatus": "forthcoming",
       "description": "Tests whether an apparent contractual gap really marks the point where a document has run out of meaning. The study removes negotiated terms from real contracts and asks lay readers, law students, practicing lawyers, and six frontier language models to reconstruct them. Lay readers were correct 55% of the time, lawyers nearly 60%, and the models 88.3%; the models also recovered masked clauses in 87% of 119 additional unseen commercial agreements. The paper argues that hypothetical bargains are often statistically legible, while proposing adversarial safeguards and Choice of Model clauses for legal use.",
       "keywords": [
         "contract law",
@@ -50,40 +84,24 @@
       "url": "https://works.battleoftheforms.com/papers/generative-gap-filling/",
       "sameAs": [
         "https://yonathanarbel.com/downloads/Generative-Gap-Filling.pdf",
-        "https://works.battleoftheforms.com/papers/generative-gap-filling/",
-        "https://github.com/yonathanarbel/my-works-for-llm",
+        "https://arxiv.org/abs/2608.21401",
         "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7153418",
-        "https://osf.io/5bqda/",
         "https://www.wikidata.org/wiki/Q140679419"
       ],
-      "isPartOf": {
-        "@id": "https://works.battleoftheforms.com/#dataset"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://works.battleoftheforms.com/#dataset"
+        },
+        {
+          "@type": "Periodical",
+          "name": "Cornell Law Review"
+        }
+      ],
       "encoding": [
         {
           "@type": "MediaObject",
           "encodingFormat": "text/markdown",
           "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/index.md"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/fulltext.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/fulltext_clean.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/fulltext_raw.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "application/pdf",
-          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/paper.pdf"
         },
         {
           "@type": "MediaObject",
@@ -97,16 +115,41 @@
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/claims.jsonl"
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/fulltext.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/fulltext_clean.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/fulltext.md"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/fulltext_raw.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "application/pdf",
+          "contentUrl": "https://yonathanarbel.com/downloads/Generative-Gap-Filling.pdf"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/qa.jsonl"
+          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/propositions.jsonl"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/generative-gap-filling/propositions.md"
         }
       ],
-      "citation": "Yonathan A. Arbel & David A. Hoffman, Generative Gap Filling, Working Paper (2026)."
+      "citation": "Yonathan A. Arbel & David A. Hoffman, Generative Gap Filling, 112 Cornell L. Rev. (forthcoming July 2027)."
     }
   ]
 }

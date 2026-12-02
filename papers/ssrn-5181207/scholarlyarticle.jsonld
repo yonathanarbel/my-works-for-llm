@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "Tax Levers for a Safer AI Future",
+  "name": "Racing to Safety: Tax Policy for AI Safety-by-Design",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -12,9 +12,14 @@
       "@type": "PropertyValue",
       "propertyID": "SSRN",
       "value": "5181207"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.25172/smulr.79.2.6"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-5181207/",
+  "url": "https://works.battleoftheforms.com/papers/racing-to-safety/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,17 +34,14 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5181207"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5181207",
+    "https://scholar.smu.edu/smulr/vol79/iss2/6/"
   ],
-  "datePublished": "2025",
+  "datePublished": "2026",
   "author": [
     {
       "@type": "Person",
-      "name": "Mirit Eyal",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "University of Alabama School of Law"
-      }
+      "name": "Mirit Eyal-Cohen"
     },
     {
       "@type": "Person",
@@ -47,9 +49,12 @@
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Mirit Eyal-Cohen & Yonathan A. Arbel, Racing to Safety: Tax Policy for AI Safety-by-Design, 79 SMU L. Rev. 393 (2026).",
+  "creativeWorkStatus": "published",
   "abstract": "Professors Mirit Eyal and Yonathan Arbel argue that AI development suffers from a capability-safety gap rooted in social misalignment: developers capture the rewards from stronger systems while many risks are shifted to society. They propose an integrated fiscal framework that rewards producer investment in safety research, stimulates consumer demand for certified safe AI, and imposes corrective taxes or recaptures prior benefits after unsafe development. The framework uses existing tax-administration capacities but is meant to complement, not replace, other regulation.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

@@ -12,9 +12,14 @@
       "@type": "PropertyValue",
       "propertyID": "SSRN",
       "value": "4962098"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.1111/jels.12400"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-4962098/",
+  "url": "https://works.battleoftheforms.com/papers/readability-contracts/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -30,20 +35,24 @@
   },
   "sameAs": [
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4962098",
+    "https://doi.org/10.1111/jels.12400",
     "https://www.wikidata.org/wiki/Q140679410"
   ],
   "datePublished": "2024",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
-  "abstract": "Professor Yonathan Arbel tests the empirical premises of the plain-language movement using nearly two million contracts and a large benchmark corpus of texts adults voluntarily read. Consumer credit-card agreements have median readability scores close to daily news, while privacy policies are somewhat harder and commercial contracts and franchise disclosures are substantially harder. The article also finds that standard readability formulas are unreliable, implementation-sensitive, and weakly connected to consumer outcomes, and that the familiar claim that most American adults read only at a sixth- or eighth-grade level lacks adequate support. It recommends greater attention to substantive market problems, genuinely vulnerable readers, and governed consumer-side smart readers rather than universal grade-level drafting mandates.",
+  "citation": "Yonathan A. Arbel, The Readability of Contracts: Big Data Analysis, 21 J. Empirical Legal Stud. 927 (2024).",
+  "creativeWorkStatus": "published",
+  "abstract": "Professor Yonathan Arbel challenges the empirical foundations of the plain-language movement. Using nearly two million commercial, consumer-credit, privacy-policy, and franchise documents, plus a large comparison corpus of texts adults voluntarily read, he finds that consumer credit-card agreements have median readability scores close to ordinary news. Privacy policies are somewhat harder, while commercial contracts and franchise disclosure documents are substantially harder. The results therefore do not support a general claim that consumer contracts are linguistically beyond the reach of most American adults.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [
     "contract readability",

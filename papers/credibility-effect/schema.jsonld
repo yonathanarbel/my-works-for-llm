@@ -2,18 +2,51 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://works.battleoftheforms.com/#person",
+      "@id": "https://www.wikidata.org/wiki/Q140679377",
       "name": "Yonathan A. Arbel",
+      "alternateName": [
+        "Yonathan Arbel",
+        "Yonatan Arbel"
+      ],
+      "jobTitle": "William Alfred Rose Professor of Law",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Alabama School of Law",
+        "url": "https://law.ua.edu/"
+      },
       "url": "https://yonathanarbel.com/",
       "sameAs": [
-        "https://yonathanarbel.com/",
-        "https://works.battleoftheforms.com/",
-        "https://github.com/yonathanarbel",
+        "https://www.wikidata.org/wiki/Q140679377",
         "https://orcid.org/0000-0003-0770-613X",
-        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
         "https://scholar.google.com/citations?user=8QlkRNMAAAAJ",
-        "https://www.wikidata.org/wiki/Q140679377"
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
+        "https://github.com/yonathanarbel",
+        "https://law.ua.edu/faculty_staff/yonathan-arbel/",
+        "https://law-ai.org/team/yonathan-a-arbel/",
+        "https://openalex.org/A5060293595"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "The Hebrew University of Jerusalem"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harvard University"
+        }
+      ],
+      "knowsAbout": [
+        "Contract law",
+        "Consumer law",
+        "Artificial intelligence and law",
+        "AI governance",
+        "Empirical legal studies"
       ]
     },
     {
@@ -24,9 +57,16 @@
       "author": [
         {
           "@type": "Person",
+          "@id": "https://www.wikidata.org/wiki/Q140679377",
           "name": "Yonathan A. Arbel"
         }
       ],
+      "creativeWorkStatus": "published",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1086/724220"
+      },
       "datePublished": "2023",
       "description": "Analyzing how audience perception and credibility interact with defamation law's doctrinal framework.",
       "keywords": [
@@ -34,39 +74,25 @@
         "empirical"
       ],
       "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license": "https://rightsstatements.org/page/InC/1.0/",
       "url": "https://works.battleoftheforms.com/papers/credibility-effect/",
       "sameAs": [
         "https://chicagounbound.uchicago.edu/jls/vol52/iss2/5/"
       ],
-      "isPartOf": {
-        "@id": "https://works.battleoftheforms.com/#dataset"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://works.battleoftheforms.com/#dataset"
+        },
+        {
+          "@type": "Periodical",
+          "name": "Journal of Legal Studies"
+        }
+      ],
       "encoding": [
         {
           "@type": "MediaObject",
           "encodingFormat": "text/markdown",
           "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/index.md"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/fulltext.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/fulltext_clean.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/fulltext_raw.txt"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "application/pdf",
-          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/paper.pdf"
         },
         {
           "@type": "MediaObject",
@@ -81,15 +107,15 @@
         {
           "@type": "MediaObject",
           "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/claims.jsonl"
+          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/propositions.jsonl"
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/qa.jsonl"
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/credibility-effect/propositions.md"
         }
       ],
-      "citation": "Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, Journal of Legal Studies (2023)."
+      "citation": "Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, 52 J. Legal Stud. 417 (2023)."
     }
   ]
 }

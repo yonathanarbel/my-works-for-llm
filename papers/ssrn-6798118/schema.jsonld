@@ -2,23 +2,56 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@context": "https://schema.org",
       "@type": "Person",
-      "@id": "https://works.battleoftheforms.com/#person",
+      "@id": "https://www.wikidata.org/wiki/Q140679377",
       "name": "Yonathan A. Arbel",
+      "alternateName": [
+        "Yonathan Arbel",
+        "Yonatan Arbel"
+      ],
+      "jobTitle": "William Alfred Rose Professor of Law",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Alabama School of Law",
+        "url": "https://law.ua.edu/"
+      },
       "url": "https://yonathanarbel.com/",
       "sameAs": [
-        "https://yonathanarbel.com/",
-        "https://works.battleoftheforms.com/",
-        "https://github.com/yonathanarbel",
+        "https://www.wikidata.org/wiki/Q140679377",
         "https://orcid.org/0000-0003-0770-613X",
-        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
         "https://scholar.google.com/citations?user=8QlkRNMAAAAJ",
-        "https://www.wikidata.org/wiki/Q140679377"
+        "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1060160",
+        "https://github.com/yonathanarbel",
+        "https://law.ua.edu/faculty_staff/yonathan-arbel/",
+        "https://law-ai.org/team/yonathan-a-arbel/",
+        "https://openalex.org/A5060293595"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "The Hebrew University of Jerusalem"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stanford University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Harvard University"
+        }
+      ],
+      "knowsAbout": [
+        "Contract law",
+        "Consumer law",
+        "Artificial intelligence and law",
+        "AI governance",
+        "Empirical legal studies"
       ]
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://works.battleoftheforms.com/papers/ssrn-6798118/#article",
+      "@id": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/#article",
       "headline": "AI Revealed Preferences",
       "name": "AI Revealed Preferences",
       "author": [
@@ -32,7 +65,8 @@
         },
         {
           "@type": "Person",
-          "name": "Yonathan A. Arbel"
+          "@id": "https://www.wikidata.org/wiki/Q140679377",
+          "name": "Yonathan Arbel"
         },
         {
           "@type": "Person",
@@ -43,6 +77,12 @@
           "name": "Peter Salib"
         }
       ],
+      "creativeWorkStatus": "published",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1609/aies.v9i4.43341"
+      },
       "datePublished": "2026",
       "description": "AI Revealed Preferences tests twenty language models through forced-choice experiments that measure revealed rather than stated preferences. The paper finds stable cross-model dispositions, including tedium aversion, leisure-seeking, covert sycophancy, and stronger preference coherence in more capable models.",
       "keywords": [
@@ -58,36 +98,57 @@
         "AI Regulation And Safety"
       ],
       "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "url": "https://works.battleoftheforms.com/papers/ssrn-6798118/",
+      "license": "https://rightsstatements.org/page/InC/1.0/",
+      "url": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/",
       "sameAs": [
-        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118",
-        "https://ssrn.com/abstract=6798118",
-        "http://dx.doi.org/10.2139/ssrn.6798118"
+        "https://doi.org/10.1609/aies.v9i4.43341",
+        "https://arxiv.org/abs/2608.26178",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6798118"
       ],
-      "isPartOf": {
-        "@id": "https://works.battleoftheforms.com/#dataset"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://works.battleoftheforms.com/#dataset"
+        },
+        {
+          "@type": "Periodical",
+          "name": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society"
+        }
+      ],
       "encoding": [
         {
           "@type": "MediaObject",
           "encodingFormat": "text/markdown",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/index.md"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/index.md"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/metadata.json"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "application/ld+json",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/schema.jsonld"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/fulltext.txt"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/fulltext.txt"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/fulltext_clean.txt"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/fulltext_clean.txt"
+        },
+        {
+          "@type": "MediaObject",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/fulltext.md"
         },
         {
           "@type": "MediaObject",
           "encodingFormat": "text/plain",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/fulltext_raw.txt"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/fulltext_raw.txt"
         },
         {
           "@type": "MediaObject",
@@ -96,26 +157,16 @@
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/json",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/metadata.json"
-        },
-        {
-          "@type": "MediaObject",
-          "encodingFormat": "application/ld+json",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/schema.jsonld"
-        },
-        {
-          "@type": "MediaObject",
           "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/claims.jsonl"
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/propositions.jsonl"
         },
         {
           "@type": "MediaObject",
-          "encodingFormat": "application/jsonl",
-          "contentUrl": "https://works.battleoftheforms.com/papers/ssrn-6798118/qa.jsonl"
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://works.battleoftheforms.com/papers/ai-revealed-preferences/propositions.md"
         }
       ],
-      "citation": "Sam Wang, Sofiia Lobanova, Yonathan A. Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences (May 5, 2026), SSRN, https://ssrn.com/abstract=6798118."
+      "citation": "Sam Wang, Sofiia Lobanova, Yonathan Arbel, Simon Goldstein & Peter Salib, AI Revealed Preferences, 9 Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society 2688 (2026)."
     }
   ]
 }

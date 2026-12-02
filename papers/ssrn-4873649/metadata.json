@@ -1,10 +1,10 @@
 {
-  "title": "ssrn-4873649",
+  "title": "Judicial Economy in the Age of AI",
   "slug": "ssrn-4873649",
   "year": 2025,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -22,5 +22,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2025,
+  "expected_year": null,
+  "preprint_year": 2024,
+  "publication_status": "published",
+  "canonical_slug": "judicial-economy-ai",
+  "citation": "Yonathan A. Arbel, Judicial Economy in the Age of AI, 96 U. Colo. L. Rev. 549 (2025).",
+  "ssrn_id": "4873649",
+  "same_as": [
+    "https://lawreview.colorado.edu/print/volume-96/judicial-economy-in-the-age-of-ai-yonathan-a-arbel/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4873649"
+  ]
 }

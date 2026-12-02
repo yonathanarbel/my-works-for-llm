@@ -30,9 +30,12 @@
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan A. Arbel"
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Thinking the Unthinkable: AI in the Service of Justice, Capstone Lawyer (2024).",
+  "creativeWorkStatus": "published",
   "abstract": "Argues that large language models can provide context-sensitive evidence of ordinary meaning as a supplement to dictionaries, precedent, interpretive canons, and judicial intuition. Using Judge Kevin Newsom's concurrence in the Eleventh Circuit's Snell trampoline-insurance dispute, the essay explains generative interpretation, proposes cross-model verification, transparent prompt records, advisory use, and human oversight, and assesses its implications for courts, lawyers, clients, and legal education.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

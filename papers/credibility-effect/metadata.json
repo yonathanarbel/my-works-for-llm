@@ -2,9 +2,12 @@
   "paper_id": "credibility-effect",
   "title": "The Credibility Effect: Defamation Law and Audiences",
   "authors": [
-    "Yonathan A. Arbel"
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    }
   ],
-  "year": "2023",
+  "year": 2023,
   "venue": "Journal of Legal Studies",
   "abstract": "Analyzing how audience perception and credibility interact with defamation law's doctrinal framework.",
   "keywords": [
@@ -17,7 +20,7 @@
   "mention_topics": [],
   "not_topics": [],
   "topic_confidence": "human-curated-seed",
-  "citation": "Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, Journal of Legal Studies (2023).",
+  "citation": "Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, 52 J. Legal Stud. 417 (2023).",
   "canonical_url": "https://works.battleoftheforms.com/papers/credibility-effect/",
   "mirror_url": "https://works.yonathanarbel.com/papers/credibility-effect/",
   "ssrn_id": null,
@@ -60,5 +63,11 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2023,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "credibility-effect",
+  "doi": "10.1086/724220"
 }

@@ -1,12 +1,16 @@
 {
-  "title": "ssrn-3501175",
+  "title": "Theory of the Nudnik: The Future of Consumer Activism and What We Can Do to Stop It",
   "slug": "ssrn-3501175",
   "year": 2020,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
+    },
+    {
+      "given": "Roy",
+      "family": "Shapira"
     }
   ],
   "author_zh": "约纳坦·阿贝尔，美国阿拉巴马大学法学院教授",
@@ -22,5 +26,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2020,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "theory-nudnik",
+  "citation": "Yonathan A. Arbel & Roy Shapira, Theory of the Nudnik: The Future of Consumer Activism and What We Can Do to Stop It, 73 Vand. L. Rev. 929 (2020).",
+  "ssrn_id": "3501175",
+  "same_as": [
+    "https://scholarship.law.vanderbilt.edu/vlr/vol73/iss4/1/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3501175"
+  ]
 }

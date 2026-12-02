@@ -1,12 +1,12 @@
 {
   "title": "The Generative Reasonable Person",
   "slug": "ssrn-5377475",
-  "ssrn_id": 5377475,
+  "ssrn_id": "5377475",
   "ssrn_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377475",
-  "year": 2026,
+  "year": 2025,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
     }
@@ -39,5 +39,15 @@
     "大型语言模型",
     "实证法学"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": null,
+  "expected_year": 2027,
+  "preprint_year": 2025,
+  "publication_status": "forthcoming",
+  "canonical_slug": "generative-reasonable-person",
+  "citation": "Yonathan A. Arbel, The Generative Reasonable Person, BYU Law Review (forthcoming 2027).",
+  "same_as": [
+    "https://arxiv.org/abs/2508.02766",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5377475"
+  ]
 }

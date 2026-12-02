@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "J,V0N0 1",
+  "name": "Regulating Information with Bayesian Audiences",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3452662"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3452662/",
+  "url": "https://works.battleoftheforms.com/papers/regulating-information-with-bayesian-audiences/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,26 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3452662"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3452662",
+    "https://scholarship.law.ua.edu/fac_working_papers/14/"
   ],
-  "datePublished": "2020",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Murat C. Mungan"
     }
   ],
+  "citation": "Yonathan A. Arbel & Murat C. Mungan, Regulating Information with Bayesian Audiences, George Mason Law & Economics Research Paper No. 19-28 (2019, revised 2020).",
+  "creativeWorkStatus": "earlier version",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that information regulation often overlooks how audiences adjust their beliefs and actions based on the strictness of laws governing statement veracity. His research aims to address this \"audience gap\" by using a Bayesian game to model interactions between speakers, targets, and audiences, particularly examining how legal strictness impacts their behavior and the resulting information landscape.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

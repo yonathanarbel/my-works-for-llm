@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "name": "DDeePPaauull LLaaww RReevviieeww",
+  "name": "Consumer Activism: From the Informed Minority to the Crusading Minority",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -14,7 +14,7 @@
       "value": "3568768"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-3568768/",
+  "url": "https://works.battleoftheforms.com/papers/consumer-activism/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +29,27 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3568768"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3568768",
+    "https://via.library.depaul.edu/law-review/vol69/iss2/3/"
   ],
   "datePublished": "2020",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
+    },
+    {
+      "@type": "Person",
+      "name": "Roy Shapira"
     }
   ],
+  "citation": "Yonathan A. Arbel & Roy Shapira, Consumer Activism: From the Informed Minority to the Crusading Minority, 69 DePaul L. Rev. 233 (2020).",
+  "creativeWorkStatus": "published",
   "abstract": "Professor Yonathan Arbel of the University of Alabama School of Law argues that traditional consumer protection, thought to rely on an \"informed minority\" reading contracts, is ineffective. Instead, a new type of activist, the \"nudnik\" or \"crusading minority,\" drives market discipline. Motivated by moral outrage and a sense of justice rather than contract details, nudniks use public shaming, complaints, and lawsuits to punish firms for perceived wrongdoings. These actions create broad benefits, making nudniks the \"unsung heroes\" of consumer markets, even if their individual motivations or actions can sometimes be controversial.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

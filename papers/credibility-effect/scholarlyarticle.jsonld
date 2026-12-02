@@ -7,6 +7,11 @@
       "@type": "PropertyValue",
       "propertyID": "paper_id",
       "value": "credibility-effect"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.1086/724220"
     }
   ],
   "url": "https://works.battleoftheforms.com/papers/credibility-effect/",
@@ -26,12 +31,16 @@
   "sameAs": [
     "https://chicagounbound.uchicago.edu/jls/vol52/iss2/5/"
   ],
+  "datePublished": "2023",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan A. Arbel"
+      "name": "Yonathan A. Arbel",
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, The Credibility Effect: Defamation Law and Audiences, 52 J. Legal Stud. 417 (2023).",
+  "creativeWorkStatus": "published",
   "abstract": "Analyzing how audience perception and credibility interact with defamation law's doctrinal framework.",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

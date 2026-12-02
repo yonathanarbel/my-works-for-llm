@@ -1,12 +1,16 @@
 {
-  "title": "ssrn-3568768",
+  "title": "Consumer Activism: From the Informed Minority to the Crusading Minority",
   "slug": "ssrn-3568768",
   "year": 2020,
   "authors": [
     {
-      "given": "Yonathan",
+      "given": "Yonathan A.",
       "family": "Arbel",
       "affiliation": "University of Alabama School of Law"
+    },
+    {
+      "given": "Roy",
+      "family": "Shapira"
     }
   ],
   "author_zh": "约纳坦·阿贝尔，美国阿拉巴马大学法学院教授",
@@ -22,5 +26,16 @@
     "人工智能",
     "法律"
   ],
-  "repeat_name": true
+  "repeat_name": true,
+  "publication_year": 2020,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "consumer-activism",
+  "citation": "Yonathan A. Arbel & Roy Shapira, Consumer Activism: From the Informed Minority to the Crusading Minority, 69 DePaul L. Rev. 233 (2020).",
+  "ssrn_id": "3568768",
+  "same_as": [
+    "https://via.library.depaul.edu/law-review/vol69/iss2/3/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3568768"
+  ]
 }

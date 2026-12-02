@@ -2,10 +2,40 @@
   "paper_id": "open-questions-ai-safety",
   "title": "Open Questions in Law and AI Safety: An Emerging Research Agenda",
   "authors": [
-    "Yonathan A. Arbel",
-    "multiple authors"
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    },
+    {
+      "given": "Ryan",
+      "family": "Copus"
+    },
+    {
+      "given": "Kevin",
+      "family": "Frazier"
+    },
+    {
+      "given": "Noam",
+      "family": "Kolt"
+    },
+    {
+      "given": "Alan Z.",
+      "family": "Rozenshtein"
+    },
+    {
+      "given": "Peter N.",
+      "family": "Salib"
+    },
+    {
+      "given": "Chinmayi",
+      "family": "Sharma"
+    },
+    {
+      "given": "Matthew",
+      "family": "Tokson"
+    }
   ],
-  "year": "2024",
+  "year": 2024,
   "venue": "Lawfare",
   "abstract": "Mapping the open questions at the intersection of law and AI safety, from governance design to institutional responses to advanced AI systems.",
   "keywords": [
@@ -18,7 +48,7 @@
   "mention_topics": [],
   "not_topics": [],
   "topic_confidence": "human-curated-seed",
-  "citation": "Yonathan A. Arbel & multiple authors, Open Questions in Law and AI Safety: An Emerging Research Agenda, Lawfare (2024).",
+  "citation": "Yonathan A. Arbel et al., Open Questions in Law and AI Safety: An Emerging Research Agenda, Lawfare (2024).",
   "canonical_url": "https://works.battleoftheforms.com/papers/open-questions-ai-safety/",
   "mirror_url": "https://works.yonathanarbel.com/papers/open-questions-ai-safety/",
   "ssrn_id": null,
@@ -61,5 +91,10 @@
       "confidence": "machine-linked",
       "limitations": "Machine-linked claim. Use the evidence quote and PDF before treating it as a quotation or as a complete statement of the paper's position."
     }
-  ]
+  ],
+  "publication_year": 2024,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "open-questions-ai-safety"
 }

@@ -12,9 +12,14 @@
       "@type": "PropertyValue",
       "propertyID": "SSRN",
       "value": "2820650"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.1016/j.irle.2016.08.001"
     }
   ],
-  "url": "https://works.battleoftheforms.com/papers/ssrn-2820650/",
+  "url": "https://works.battleoftheforms.com/papers/shielding-assets-lending/",
   "isPartOf": {
     "@type": "Dataset",
     "name": "my-works-for-llm",
@@ -29,19 +34,23 @@
     ]
   },
   "sameAs": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2820650"
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2820650",
+    "https://doi.org/10.1016/j.irle.2016.08.001"
   ],
   "datePublished": "2016",
   "author": [
     {
       "@type": "Person",
-      "name": "Yonathan Arbel",
+      "name": "Yonathan A. Arbel",
       "affiliation": {
         "@type": "Organization",
         "name": "University of Alabama School of Law"
-      }
+      },
+      "@id": "https://www.wikidata.org/wiki/Q140679377"
     }
   ],
+  "citation": "Yonathan A. Arbel, Shielding of Assets and Lending Contracts, 48 Int'l Rev. L. & Econ. 26 (2016), https://doi.org/10.1016/j.irle.2016.08.001.",
+  "creativeWorkStatus": "published",
   "abstract": "The primary means of enforcement of legal liabilities is through the seizure of debtors’ assets. However, debtors can shield their assets in various ways and thereby reduce the power of en- forcement. This paper studies the circumstances under which a debtor would choose to shield as- sets and the value of assets that would be shielded. A key idea is that borrower’s wealth mutes shielding incentives. Intuitively, avoiding debts through shielding requires that enough assets will be shielded, for else the debts can be collected from exposed assets. A wealthier debtor would thus need to shield more assets, and at a greater cost, than a debtor with limited wealth. Using this basic understanding, I develop a theory of asset shielding and explore its implications for incomplete lending contracts, explaining the role of eq- uity agreements, equity cushions and collateral, and debt forgiveness, and explore the some of the policy implications. 1 Electronic copy available at: https://ssrn.com/abstract=2820650 1. INTRODUCTION The primary means of enforcement of civil legal liabilities, such as debt contracts, taxes, or tort judgments, is through the seizure of debtors’ assets. However, as Section 2 discusses, debtors are",
   "license": "https://rightsstatements.org/page/InC/1.0/",
   "keywords": [

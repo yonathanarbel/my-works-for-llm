@@ -1,0 +1,20 @@
+{
+  "excluded_publications": [
+    "npl-in-trust-we-trust",
+    "npl-apologies-as-tort-reform",
+    "npl-private-law-and-asset-shielding",
+    "npl-summer-school-announcment-contract-law-in-a-liberal-society",
+    "npl-specific-performance-in-action",
+    "npl-private-law-ip-conference-at-harvard-law-school",
+    "npl-how-to-get-away-with-negligence-john-goldberg-on-robin-west",
+    "npl-new-contributions-to-the-law-of-property-by-henry-smith-realism-numerus-clausus-and-custom",
+    "npl-charles-fried-contract-as-promise-2-0",
+    "npl-private-law-consortium-day-2-part-a",
+    "npl-sioe-isnie-2015-institutions-organizations-economics",
+    "npl-the-acrobatics-of-usury"
+  ],
+  "reason": "New Private Law Blog posts remain in the personal bibliography. Research articles, chapters, working papers, reviews, reports, dissertations and signed essays are covered by the corpus.",
+  "historical_versions": {
+    "ssrn-3452662": "Earlier manuscript of Defamation with Bayesian Audiences, retained for source-specific citations."
+  }
+}

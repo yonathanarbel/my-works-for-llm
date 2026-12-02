@@ -1,0 +1,21 @@
+{
+  "title": "Payday",
+  "authors": [
+    {
+      "given": "Yonathan A.",
+      "family": "Arbel"
+    }
+  ],
+  "year": 2020,
+  "publication_year": 2020,
+  "expected_year": null,
+  "preprint_year": null,
+  "publication_status": "published",
+  "canonical_slug": "payday",
+  "citation": "Yonathan A. Arbel, Payday, 98 Wash. U. L. Rev. 1 (2020).",
+  "ssrn_id": "3547007",
+  "same_as": [
+    "https://journals.library.wustl.edu/lawreview/article/id/4444/",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3547007"
+  ]
+}
