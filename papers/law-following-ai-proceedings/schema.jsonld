@@ -25,7 +25,10 @@
         "https://github.com/yonathanarbel",
         "https://law.ua.edu/faculty_staff/yonathan-arbel/",
         "https://law-ai.org/team/yonathan-a-arbel/",
-        "https://openalex.org/A5060293595"
+        "https://openalex.org/A5060293595",
+        "https://works.battleoftheforms.com/",
+        "https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Arbel,+Yonathan+A.%22",
+        "https://huggingface.co/yonathanarbel"
       ],
       "alumniOf": [
         {
@@ -47,7 +50,9 @@
         "Artificial intelligence and law",
         "AI governance",
         "Empirical legal studies"
-      ]
+      ],
+      "image": "https://yonathanarbel.com/images/headshot-2026.jpg",
+      "email": "mailto:yarbel@law.ua.edu"
     },
     {
       "@type": "ScholarlyArticle",
@@ -194,7 +199,9 @@
       "description": "A report from the inaugural Workshop on Law-Following AI synthesizing research themes on AI agents designed to refuse illegal orders or illegal means, including liability, automated legal reasoning and evaluation, automated compliance, AI-agent standards of care, fiduciary framings, AI mental states, legal status, and international humanitarian law.",
       "keywords": [
         "ai",
-        "regulation"
+        "regulation",
+        "AI Regulation And Safety",
+        "Artificial Intelligence And Law"
       ],
       "isAccessibleForFree": true,
       "license": "https://rightsstatements.org/page/InC/1.0/",

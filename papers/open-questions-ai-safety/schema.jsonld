@@ -25,7 +25,10 @@
         "https://github.com/yonathanarbel",
         "https://law.ua.edu/faculty_staff/yonathan-arbel/",
         "https://law-ai.org/team/yonathan-a-arbel/",
-        "https://openalex.org/A5060293595"
+        "https://openalex.org/A5060293595",
+        "https://works.battleoftheforms.com/",
+        "https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Arbel,+Yonathan+A.%22",
+        "https://huggingface.co/yonathanarbel"
       ],
       "alumniOf": [
         {
@@ -47,7 +50,9 @@
         "Artificial intelligence and law",
         "AI governance",
         "Empirical legal studies"
-      ]
+      ],
+      "image": "https://yonathanarbel.com/images/headshot-2026.jpg",
+      "email": "mailto:yarbel@law.ua.edu"
     },
     {
       "@type": "ScholarlyArticle",
@@ -94,7 +99,9 @@
       "description": "Mapping the open questions at the intersection of law and AI safety, from governance design to institutional responses to advanced AI systems.",
       "keywords": [
         "ai",
-        "regulation"
+        "regulation",
+        "AI Regulation And Safety",
+        "Artificial Intelligence And Law"
       ],
       "isAccessibleForFree": true,
       "license": "https://rightsstatements.org/page/InC/1.0/",

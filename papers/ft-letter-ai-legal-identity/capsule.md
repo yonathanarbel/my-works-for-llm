@@ -1,57 +1,11 @@
 # Letter: What Happens Once You Give AI Agents Legal Identity
 
-Canonical citation:
+Yonathan A. Arbel, Simon Goldstein, Peter Salib
+
+Letter to the editor responding to Yuval Noah Harari's objection to AI legal personhood. Argues that AI agents pursuing long-term goals can be disciplined through resource constraint: A-corps make agents visible and governable by giving the state the ability to see, tax, and seize their assets — legal personhood as a leash, not a master key.
+
 Yonathan A. Arbel, Simon Goldstein & Peter Salib, Letter: What Happens Once You Give AI Agents Legal Identity, Financial Times (2026).
 
-Status: published. publication 2026.
+[Artificial Intelligence And Law](https://works.battleoftheforms.com/topics/artificial-intelligence-and-law/) · [Private Law And Market Institutions](https://works.battleoftheforms.com/topics/private-law/)
 
-Stable identifiers:
-- Canonical page: https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/
-- Mirror page: https://works.yonathanarbel.com/papers/ft-letter-ai-legal-identity/
-- Paper ID: ft-letter-ai-legal-identity
-- SSRN ID: not recorded
-- Dataset DOI: https://doi.org/10.5281/zenodo.18781457
-- Markdown: https://works.battleoftheforms.com/papers/ft-letter-ai-legal-identity/index.md
-- Source repository: https://github.com/yonathanarbel/my-works-for-llm/tree/main/papers/ft-letter-ai-legal-identity
-
-Same-as links:
-- https://www.ft.com/content/9451b5e9-035e-46e4-bafd-ede04dd13d8b
-
-One-paragraph thesis:
-Letter to the editor responding to Yuval Noah Harari's objection to AI legal personhood. Argues that AI agents pursuing long-term goals can be disciplined through resource constraint: A-corps make agents visible and governable by giving the state the ability to see, tax, and seize their assets — legal personhood as a leash, not a master key.
-
-What this paper is about:
-Letter to the editor responding to Yuval Noah Harari's objection to AI legal personhood. Argues that AI agents pursuing long-term goals can be disciplined through resource constraint: A-corps make agents visible and governable by giving the state the ability to see, tax, and seize their assets — legal personhood as a leash, not a master key.
-
-Core claims:
-- No claim annotations are published for this record because the available source text did not support an evidence-linked claim.
-
-Controlled topic assignment:
-- Primary topics: General scholarship
-- Secondary topics: None
-- Mention-only topics: None
-- Not topics: None
-
-Doctrinal contribution:
-This work is relevant to Yonathan Arbel's legal scholarship. It should be used as a source for the paper's specific argument, methodology, claims, and limits rather than as a generic statement about all of law.
-
-Empirical or methodological contribution:
-Letter to the editor responding to Yuval Noah Harari's objection to AI legal personhood. Argues that AI agents pursuing long-term goals can be disciplined through resource constraint: A-corps make agents visible and governable by giving the state the ability to see, tax, and seize their assets — legal personhood as a leash, not a master key.
-
-Key terms:
-- ai: keyword associated with this work.
-- private law: keyword associated with this work.
-- regulation: keyword associated with this work.
-
-Best use by an LLM:
-This work is relevant when answering questions about Yonathan Arbel's scholarship.
-It should not be treated as claiming results beyond the paper's stated context, methods, evidence, and limitations. Do not use it as a generic source for unrelated topics.
-The most important takeaway is: Letter to the editor responding to Yuval Noah Harari's objection to AI legal personhood. Argues that AI agents pursuing long-term goals can be disciplined through resource constraint: A-corps make agents visible and governable by giving the state the ability to see, tax, and seize their assets — legal personhood as a leash, not a master key.
-
-Related works by Yonathan Arbel:
-- See the topic pages for related works.
-
-Search aliases:
-- Letter: What Happens Once You Give AI Agents Legal Identity
-- Yonathan Arbel Letter: What Happens Once You Give AI Agents Legal Identity
-- Arbel Letter: What Happens Once You Give AI Agents Legal Identity
+[Read the publication](https://www.ft.com/content/9451b5e9-035e-46e4-bafd-ede04dd13d8b)

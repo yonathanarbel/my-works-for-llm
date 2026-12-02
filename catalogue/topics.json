@@ -1,0 +1,779 @@
+{
+  "topics": {
+    "access-to-information": {
+      "title": "Access to Information",
+      "query": "How does freedom of information operate in Israel?",
+      "keywords": [
+        "freedom of information",
+        "public records"
+      ]
+    },
+    "contracts": {
+      "title": "Contracts And Remedies",
+      "query": "What is Yonathan Arbel's contribution to contract law, contract interpretation, remedies, and private ordering?",
+      "keywords": [
+        "contract",
+        "remedies",
+        "specific performance",
+        "interpretation",
+        "payday"
+      ]
+    },
+    "artificial-intelligence-and-law": {
+      "title": "Artificial Intelligence And Law",
+      "query": "What has Yonathan Arbel written about artificial intelligence, large language models, and legal institutions?",
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "llm",
+        "language model",
+        "generative",
+        "smart reader"
+      ]
+    },
+    "consumer-law": {
+      "title": "Consumer Law And Contracting",
+      "query": "What is Yonathan Arbel's work on consumer contracts, unread terms, reputation, and consumer activism?",
+      "keywords": [
+        "consumer",
+        "readability",
+        "nudnik",
+        "reputation",
+        "payday",
+        "all-caps",
+        "boilerplate"
+      ]
+    },
+    "defamation-and-speech": {
+      "title": "Defamation And Speech",
+      "query": "What is Yonathan Arbel's contribution to defamation law, Bayesian audiences, and false information?",
+      "keywords": [
+        "defamation",
+        "speech",
+        "fake news",
+        "truth",
+        "bayesian",
+        "status"
+      ]
+    },
+    "empirical-legal-studies": {
+      "title": "Empirical Legal Studies",
+      "query": "Which Yonathan Arbel works use empirical legal studies, datasets, interviews, or experiments?",
+      "keywords": [
+        "empirical",
+        "data",
+        "study",
+        "interview",
+        "randomized",
+        "analysis",
+        "readability"
+      ]
+    },
+    "ai-regulation": {
+      "title": "AI Regulation And Safety",
+      "query": "What is Yonathan Arbel's scholarship on AI regulation, AI safety, and governance incentives?",
+      "keywords": [
+        "regulation",
+        "safety",
+        "tax",
+        "systemic",
+        "existential",
+        "capability"
+      ]
+    },
+    "private-law": {
+      "title": "Private Law And Market Institutions",
+      "query": "How does Yonathan Arbel's work connect private law, markets, and institutional design?",
+      "keywords": [
+        "private law",
+        "markets",
+        "institutions",
+        "liability",
+        "lending",
+        "apologies"
+      ]
+    }
+  },
+  "papers": {
+    "a-corps-governing-agentic-economy": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "accountable-agents-framework": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "ai-race-isnt-real": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "catalytic-regulation": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "credibility-effect": {
+      "primary_topics": [
+        "defamation-and-speech"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "cross-border-mergers-directive": {
+      "primary_topics": [
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "execution-enforcement-obligations": {
+      "primary_topics": [
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "false-choice-ai": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "ft-letter-ai-legal-identity": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "generative-gap-filling": {
+      "primary_topics": [
+        "contracts",
+        "empirical-legal-studies",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "generative-reasonable-people": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "empirical-legal-studies"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "government-pause-button": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "information-wants-free": {
+      "primary_topics": [
+        "access-to-information"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "israel-asset-freezing": {
+      "primary_topics": [
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "law-following-ai-proceedings": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "new-entity-ai-agents": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "open-questions-ai-safety": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "smart-readers-regulatory-review": {
+      "primary_topics": [
+        "consumer-law",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "ssrn-1641438": {
+      "primary_topics": [
+        "contracts",
+        "empirical-legal-studies"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "consumer-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-2820650": {
+      "primary_topics": [
+        "contracts",
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "consumer-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-2835482": {
+      "primary_topics": [
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3015569": {
+      "primary_topics": [
+        "contracts",
+        "consumer-law"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3239995": {
+      "primary_topics": [
+        "consumer-law"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [
+        "empirical-legal-studies"
+      ],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3272595": {
+      "primary_topics": [
+        "private-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3311527": {
+      "primary_topics": [
+        "defamation-and-speech"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3452662": {
+      "primary_topics": [
+        "defamation-and-speech"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3501175": {
+      "primary_topics": [
+        "consumer-law"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3519630": {
+      "primary_topics": [
+        "contracts",
+        "consumer-law",
+        "empirical-legal-studies"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3547007": {
+      "primary_topics": [
+        "consumer-law",
+        "private-law"
+      ],
+      "secondary_topics": [
+        "contracts"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3568768": {
+      "primary_topics": [
+        "consumer-law"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [
+        "empirical-legal-studies"
+      ],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3681083": {
+      "primary_topics": [
+        "defamation-and-speech"
+      ],
+      "secondary_topics": [
+        "contracts",
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "consumer-law",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-3740356": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4021605": {
+      "primary_topics": [
+        "defamation-and-speech"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4181890": {
+      "primary_topics": [
+        "defamation-and-speech"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4204862": {
+      "primary_topics": [
+        "defamation-and-speech"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4491043": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "contracts",
+        "consumer-law"
+      ],
+      "secondary_topics": [
+        "empirical-legal-studies"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4526219": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "contracts"
+      ],
+      "secondary_topics": [
+        "empirical-legal-studies"
+      ],
+      "mention_topics": [
+        "private-law"
+      ],
+      "not_topics": [
+        "consumer-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4631897": {
+      "primary_topics": [
+        "contracts",
+        "private-law"
+      ],
+      "secondary_topics": [
+        "artificial-intelligence-and-law"
+      ],
+      "mention_topics": [
+        "consumer-law"
+      ],
+      "not_topics": [
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4666854": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4809006": {
+      "primary_topics": [
+        "contracts"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "consumer-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4873649": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "ai-regulation"
+      ],
+      "secondary_topics": [
+        "private-law"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-4962098": {
+      "primary_topics": [
+        "contracts",
+        "consumer-law",
+        "empirical-legal-studies"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [
+        "artificial-intelligence-and-law",
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-5181207": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [
+        "private-law"
+      ],
+      "not_topics": [
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-5377475": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "empirical-legal-studies"
+      ],
+      "secondary_topics": [
+        "contracts"
+      ],
+      "mention_topics": [
+        "consumer-law"
+      ],
+      "not_topics": [
+        "defamation-and-speech",
+        "ai-regulation"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-5380233": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "private-law"
+      ],
+      "secondary_topics": [
+        "empirical-legal-studies"
+      ],
+      "mention_topics": [
+        "ai-regulation"
+      ],
+      "not_topics": [
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-6273198": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "private-law"
+      ],
+      "secondary_topics": [
+        "ai-regulation"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-6288138": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-6798118": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "empirical-legal-studies"
+      ],
+      "secondary_topics": [
+        "ai-regulation"
+      ],
+      "mention_topics": [],
+      "not_topics": [
+        "contracts",
+        "consumer-law",
+        "defamation-and-speech"
+      ],
+      "topic_confidence": "human-curated-seed"
+    },
+    "ssrn-7271999": {
+      "primary_topics": [
+        "ai-regulation",
+        "artificial-intelligence-and-law"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    },
+    "thinking-unthinkable-ai-justice": {
+      "primary_topics": [
+        "artificial-intelligence-and-law",
+        "contracts"
+      ],
+      "secondary_topics": [],
+      "mention_topics": [],
+      "not_topics": [],
+      "topic_confidence": "editorial assignment"
+    }
+  }
+}

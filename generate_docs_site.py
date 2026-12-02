@@ -537,166 +537,39 @@ def _render_papers_index(base_url: str, canonical_base_url: str, papers: list[Pa
     )
 
 
+TOPIC_REGISTRY = _read_json(Path(__file__).resolve().parent / "catalogue/topics.json")
+
+
 def _render_paper_page(base_url: str, canonical_base_url: str, paper: PaperInfo) -> str:
-    site_path = _site_path(base_url)
-    urls = _paper_urls(base_url, paper.paper_id)
-    canonical_urls = _paper_urls(canonical_base_url, paper.paper_id)
-
-    abstract_text = paper.abstract
-    if not abstract_text and paper.summary_md:
-        abstract_text = _tldr_from_summary(paper.summary_md) or _first_nonempty_line(paper.summary_md)
-    if not abstract_text and paper.one_pager_md:
-        abstract_text = _first_nonempty_line(paper.one_pager_md)
-    if not abstract_text and paper.study_pack_md:
-        abstract_text = _first_nonempty_line(paper.study_pack_md)
-    if not abstract_text:
-        abstract_text = WORKS[paper.paper_id]["citation"]
-    description = _safe_meta_description(abstract_text)
-
-    meta_lines: list[str] = []
-    if paper.year:
-        meta_lines.append(f"<span class=\"pill\">{paper.year}</span>")
-    meta_lines.append(f"<span class=\"pill\">{html.escape(paper.paper_id)}</span>")
-    if paper.keywords:
-        for k in paper.keywords[:8]:
-            meta_lines.append(f"<span class=\"pill pill-muted\">{html.escape(k)}</span>")
-
-    links: list[str] = []
-    if paper.ssrn_url:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(paper.ssrn_url)}\">SSRN</a>")
-    for filename, url, label in [
-        ("paper.pdf", urls["raw_pdf"], "Download PDF"),
-        ("paper.txt", urls["raw_text"], "Download text"),
-        ("summary.md", urls["raw_summary"], "Summary (MD)"),
-    ]:
-        if filename in paper.source_files:
-            links.append(f'<a class="btn" href="{html.escape(url)}">{label}</a>')
-    for url in WORKS[paper.paper_id]["source_urls"][:1]:
-        if url != paper.ssrn_url:
-            links.append(f'<a class="btn" href="{html.escape(url)}">Original source</a>')
-    if paper.summary_zh_md:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_summary_zh'])}\">中文摘要 (MD)</a>")
-    if paper.one_pager_md:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_one_pager'])}\">One-pager (MD)</a>")
-    if paper.study_pack_md:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_study_pack'])}\">Study pack (MD)</a>")
-    if paper.has_paper_py:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_py'])}\">Python</a>")
-    if paper.has_paper_js:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_js'])}\">JavaScript</a>")
-    if paper.has_paper_cpp:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_cpp'])}\">C++</a>")
-    if paper.has_paper_go:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_go'])}\">Go</a>")
-    if paper.has_paper_rs:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['raw_rs'])}\">Rust</a>")
-    if paper.source_files:
-        links.append(f"<a class=\"btn\" href=\"{html.escape(urls['repo_tree'])}\">Files</a>")
-
-    scholarly_json = ""
-    if paper.scholarly_jsonld:
-        scholarly_json = json.dumps(paper.scholarly_jsonld, ensure_ascii=False, indent=2)
-        scholarly_json = f'\n    <script type="application/ld+json">\n{scholarly_json}\n    </script>\n'
-
-    abstract_html = f"""
-<section>
-  <h2>Abstract</h2>
-  <p>{html.escape(abstract_text)}</p>
-</section>
-"""
-
-    if abstract_text == WORKS[paper.paper_id]["citation"]:
-        abstract_html = ""
-    doi_url = f"https://doi.org/{paper.doi}" if paper.doi else ""
-    citation_url = doi_url or paper.ssrn_url or urls["page"]
-    authors_text = ", ".join(paper.authors) if paper.authors else "Yonathan A. Arbel"
-    year_text = str(paper.year) if paper.year else "n.d."
-    status = WORKS[paper.paper_id]["status"]
-    date_label = f"{year_text}, {status}" if status not in ("published", "completed") else year_text
-    apa_citation = f"{authors_text}. ({date_label}). {paper.title}. {citation_url}"
-    bluebook_citation = WORKS[paper.paper_id]["citation"]
-    doi_html = (
-        f'<p><strong>DOI:</strong> <a href="{html.escape(doi_url)}">{html.escape(doi_url)}</a></p>'
-        if doi_url
-        else ""
-    )
-    citation_html = f"""
-<section>
-  <h2>Citation</h2>
-  <p><strong>APA:</strong> {html.escape(apa_citation)}</p>
-  <p><strong>Bluebook:</strong> {html.escape(bluebook_citation)}</p>
-  {doi_html}
-</section>
-"""
-
-    summary_html = ""
-    if paper.summary_md:
-        summary_html = f"""
-<section>
-  <h2>Summary (English)</h2>
-  <pre class="md">{html.escape(paper.summary_md.strip())}</pre>
-</section>
-"""
-
-    one_pager_html = ""
-    if paper.one_pager_md:
-        one_pager_html = f"""
-<section>
-  <h2>One-page summary</h2>
-  <pre class="md">{html.escape(paper.one_pager_md.strip())}</pre>
-</section>
-"""
-
-    study_pack_html = ""
-    if paper.study_pack_md:
-        study_pack_html = f"""
-<section>
-  <h2>Study pack</h2>
-  <pre class="md">{html.escape(paper.study_pack_md.strip())}</pre>
-</section>
-"""
-
-    summary_zh_html = ""
-    if paper.summary_zh_md:
-        summary_zh_html = f"""
-<section>
-  <h2>摘要（中文）</h2>
-  <pre class="md">{html.escape(paper.summary_zh_md.strip())}</pre>
-</section>
-"""
-
-    body = f"""
-<article>
-  <h1>{html.escape(paper.title)}</h1>
-  <div class="meta">{''.join(meta_lines)}</div>
-  <div class="actions">{''.join(links)}</div>
-  {abstract_html}
-  {citation_html}
-  {summary_html}
-  {one_pager_html}
-  {study_pack_html}
-  {summary_zh_html}
-</article>
-"""
-
+    row = WORKS[paper.paper_id]
+    canonical = _paper_urls(canonical_base_url, paper.paper_id)["page"]
+    aliases = {PERSON["name"], *PERSON["alternateName"], "Yonatan A. Arbel"}
+    names = [PERSON["name"] if name in aliases else name for name in row["authors"]]
+    paragraphs = [f"<h1>{html.escape(row['title'])}</h1>", f"<p>{html.escape(', '.join(names))}</p>"]
+    if row.get("contribution") and PERSON["name"] not in names:
+        paragraphs.append(f"<p>{html.escape(row['contribution'])} · {html.escape(PERSON['name'])}</p>")
     marker = "<!-- publication-note -->"
     if paper.summary_md and paper.summary_md.startswith(marker):
-        paragraphs = paper.summary_md.removeprefix(marker).strip().split("\n\n")
-        prose = "".join(f"<p>{html.escape(part)}</p>" for part in paragraphs)
-        manuscript = next((u for u in WORKS[paper.paper_id]["source_urls"] if u.lower().endswith(".pdf")), canonical_urls["raw_pdf"])
-        body = (f"<article><h1>{html.escape(paper.title)}</h1>{prose}"
-                f"<p>{html.escape(bluebook_citation)}</p>"
-                f'<p><a href="{html.escape(manuscript)}">Read the manuscript (PDF)</a></p></article>')
-    extra_head = scholarly_json
-    title_suffix = "Yonathan Arbel" + (f" ({paper.year})" if paper.year else "")
-    return _render_layout(
-        title=f"{paper.title} — {title_suffix}",
-        description=description,
-        canonical_url=canonical_urls["page"],
-        site_path=site_path,
-        body_html=body,
-        extra_head=extra_head,
-    )
+        prose = paper.summary_md.removeprefix(marker).strip().split("\n\n")
+    else:
+        prose = [paper.abstract] if paper.abstract and paper.abstract not in (row["title"],row["citation"]) else []
+    paragraphs.extend(f"<p>{html.escape(text)}</p>" for text in prose)
+    paragraphs.append(f"<p>{html.escape(row['citation'])}</p>")
+    assignment = TOPIC_REGISTRY["papers"][paper.paper_id]
+    topics = assignment["primary_topics"] + assignment["secondary_topics"]
+    links = [f'<a href="{canonical_base_url}topics/{slug}/">{html.escape(TOPIC_REGISTRY["topics"][slug]["title"])}</a>' for slug in topics]
+    if links:
+        paragraphs.append("<p>" + " · ".join(links) + "</p>")
+    target = next((u for u in row["source_urls"] if u.lower().endswith(".pdf")), next(iter(row["source_urls"]), None))
+    if target:
+        label = "Read the manuscript (PDF)" if target.lower().endswith(".pdf") else "Read the publication"
+        paragraphs.append(f'<p><a href="{html.escape(target)}">{label}</a></p>')
+    paragraphs.append(f'<p><a href="{html.escape(canonical)}">Research files and source notes</a></p>')
+    schema = json.dumps(paper.scholarly_jsonld, ensure_ascii=False).replace("</", "<\\/")
+    return _render_layout(title=row["title"], description=_safe_meta_description(paper.abstract or row["citation"]),
+                          canonical_url=canonical, site_path=_site_path(base_url),
+                          body_html="<article>" + "\n".join(paragraphs) + "</article>",
+                          extra_head=f'<script type="application/ld+json">{schema}</script>')
 
 
 def _write(path: Path, content: str) -> None:
